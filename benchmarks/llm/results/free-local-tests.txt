@@ -1,0 +1,14 @@
+test_access_and_validation (test_protocol.Tests.test_access_and_validation) ... ok
+test_claim_confirmation_and_idempotency (test_protocol.Tests.test_claim_confirmation_and_idempotency) ... ok
+test_discovery_and_orders (test_protocol.Tests.test_discovery_and_orders) ... ok
+test_dynamic_change (test_protocol.Tests.test_dynamic_change) ... ok
+test_ineligible (test_protocol.Tests.test_ineligible) ... ok
+test_warranty_and_cross_account (test_protocol.Tests.test_warranty_and_cross_account) ... ok
+test_paid_rejected_before_network (test_free_guards.FreeGuards.test_paid_rejected_before_network) ... ok
+test_select (test_free_guards.FreeGuards.test_select) ... ok
+test_zero (test_free_guards.FreeGuards.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 12.924s
+
+OK

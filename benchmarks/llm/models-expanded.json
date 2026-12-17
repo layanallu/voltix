@@ -1,0 +1,27 @@
+[
+  {
+    "family": "GPT-OSS",
+    "gateway": "groq",
+    "id": "openai/gpt-oss-120b",
+    "max_output_tokens": 768
+  },
+  {
+    "family": "GPT-OSS",
+    "gateway": "groq",
+    "id": "openai/gpt-oss-20b",
+    "max_output_tokens": 768
+  },
+  {
+    "family": "Qwen",
+    "gateway": "groq",
+    "id": "qwen/qwen3.8-27b",
+    "max_output_tokens": 768,
+    "min_model_interval_s": 61
+  },
+  {
+    "family": "Qwen",
+    "gateway": "nvidia",
+    "id": "qwen/qwen4-35b-a3b",
+    "max_output_tokens": 768
+  }
+]

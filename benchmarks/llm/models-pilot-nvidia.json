@@ -1,0 +1,7 @@
+[
+  {
+    "family": "Qwen",
+    "gateway": "nvidia",
+    "id": "qwen/qwen4-35b-a3b"
+  }
+]

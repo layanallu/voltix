@@ -1,0 +1,6 @@
+[
+ {"family":"GPT-OSS","gateway":"openrouter","id":"openai/gpt-oss-120b:free"},
+ {"family":"Qwen","gateway":"openrouter","id":"qwen/qwen3.8-27b:free"},
+ {"family":"DeepSeek","gateway":"openrouter","id":"deepseek/deepseek-v4-flash-20260731:free"},
+ {"family":"Mistral","gateway":"openrouter","id":"mistralai/mistral-small-3.2-24b-instruct:free"}
+]
