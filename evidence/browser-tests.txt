@@ -1,0 +1,1 @@
+2026-12-17: Uvicorn started with a temporary SQLite database. curl GET /health returned {"status":"ok","slice":"catalog"}. Chromium launched, but page.goto(http://127.0.0.1:8765/) returned net::ERR_BLOCKED_BY_ADMINISTRATOR. Managed browser URL policy blocks navigation. No browser test completed. No screenshots or visual pass claimed.

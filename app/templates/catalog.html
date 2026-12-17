@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% from 'macros.html' import card %}
+{% block content %}
+<section class="wrap pageheading"><p class="eyebrow">THE COLLECTION</p><h1>Make it yours.</h1><p>Discover the technology that fits your life.</p></section>
+<section class="wrap catalog-section" id="filters"><form method="get" action="/catalog" class="filters" role="search"><label>Search<input name="q" value="{{ q }}" placeholder="Product or brand" maxlength="100" type="search"></label><label>Category<select name="category"><option value="">All categories</option>{% for c in categories %}<option value="{{ c.slug }}" {% if category==c.slug %}selected{% endif %}>{{ c.name }}</option>{% endfor %}</select></label><label>Brand<select name="brand"><option value="">All brands</option>{% for b in brands %}<option value="{{ b.slug }}" {% if brand==b.slug %}selected{% endif %}>{{ b.name }}</option>{% endfor %}</select></label><button class="button primary" type="submit">Apply filters</button><a href="/catalog" class="textlink">Clear</a></form>
+<p class="result-count">{{ products|length }} product{% if products|length!=1 %}s{% endif %} · Demo catalog</p>
+{% if products %}<div class="product-grid">{% for p in products %}{{ card(p) }}{% endfor %}</div>{% else %}<div class="empty"><h2>No products found.</h2><p>Try a different search or remove the filters.</p><a class="button primary" href="/catalog">See all products</a></div>{% endif %}</section>
+{% endblock %}

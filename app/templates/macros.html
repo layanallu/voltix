@@ -1,0 +1,9 @@
+{% macro art(p, hero=false) -%}
+<div class="device-art theme-{{ p.theme }}{% if hero %} art-hero{% endif %}" aria-hidden="true"><div class="orb"></div><div class="device device-{{ p.art }}"><div class="device-screen"></div><div class="device-extra"></div></div></div>
+{%- endmacro %}
+{% macro card(p) -%}
+<a class="product-card reveal" href="/products/{{ p.slug }}" aria-label="Explore {{ p.name }}">
+{{ art(p) }}
+<div class="product-copy"><p class="eyebrow">{{ p.brand_name }} · {{ p.category_name }}</p><h3>{{ p.name }}</h3><p class="tagline">{{ p.tagline }}</p><div class="product-bottom"><span>SAR {{ '{:,}'.format(p.price_sar) }}</span><span class="circle-arrow" aria-hidden="true">↗</span></div></div>
+</a>
+{%- endmacro %}
