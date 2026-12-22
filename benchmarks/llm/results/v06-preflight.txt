@@ -1,4 +1,0 @@
-usage: expanded.py [-h] [--execute] [--suite {core,actions,ui}]
-                   [--language {en,ar,both}] [--seed SEED]
-                   [--model-id MODEL_ID] --out OUT
-expanded.py: error: Explicit --execute required

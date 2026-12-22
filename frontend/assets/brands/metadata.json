@@ -1,0 +1,73 @@
+[
+  {
+    "title": "Apple",
+    "hex": "000000",
+    "source": "https://www.apple.com"
+  },
+  {
+    "title": "ASUS",
+    "hex": "000000",
+    "source": "https://www.asus.com"
+  },
+  {
+    "title": "Dell",
+    "hex": "007DB8",
+    "source": "https://www.dell.com",
+    "guidelines": "https://brand.delltechnologies.com/logos/"
+  },
+  {
+    "title": "Garmin",
+    "hex": "000000",
+    "source": "https://creative.garmin.com/styleguide/logo/",
+    "guidelines": "https://creative.garmin.com/styleguide/brand/"
+  },
+  {
+    "title": "Google",
+    "hex": "4285F4",
+    "source": "https://partnermarketinghub.withgoogle.com",
+    "guidelines": "https://about.google/brand-resource-center/brand-elements/",
+    "aliases": {
+      "loc": {
+        "ko-KR": "\uad6c\uae00"
+      }
+    }
+  },
+  {
+    "title": "Lenovo",
+    "hex": "E2231A",
+    "source": "https://news.lenovo.com/press-kits/"
+  },
+  {
+    "title": "Logitech",
+    "hex": "00B8FC",
+    "source": "https://www.logitech.com/en-us/pr/library",
+    "aliases": {
+      "dup": [
+        {
+          "title": "Logicool",
+          "hex": "00BFFF",
+          "loc": {
+            "ja-JP": "\u30ed\u30b8\u30af\u30fc\u30eb"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "title": "Samsung",
+    "hex": "1428A0",
+    "source": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+    "guidelines": "https://www.samsung.com/us/about-us/brand-identity/logo/"
+  },
+  {
+    "title": "Sony",
+    "hex": "FFFFFF",
+    "source": "https://www.sony.com"
+  },
+  {
+    "title": "Anker",
+    "hex": "00A7E1",
+    "source": "https://commons.wikimedia.org/wiki/File:Anker_logo.svg",
+    "license": "PD-textlogo; trademark restrictions may apply"
+  }
+]

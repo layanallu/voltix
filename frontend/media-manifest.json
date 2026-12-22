@@ -1,0 +1,1757 @@
+{
+  "schema_version": 2,
+  "note": "Private academic demonstration. Manufacturer photography is credited; retail/public redistribution permission has not been verified. No ownership claim. Home photography is general category imagery, not model-specific.",
+  "products": {
+    "iphone-18-pro": {
+      "variants": {
+        "Burgundy": {
+          "catalog": {
+            "path": "assets/photos/iphone-18-pro/0-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-burgundy-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVmtqbnQyNWMvcld5Yy9DTnQyVUlQYWlwUGhxdXZuRTRGejlubW1oYWpjbUJ2MUJtQ2VhYWlBc1UxbHhMSzFTQjhlcC9qYU9xUXZmS1NmbGxtTVBCNVAvWncyUEszSEVwdS9nWVBDSFpPZmY",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              940,
+              1112
+            ],
+            "dimensions": [
+              903,
+              903
+            ],
+            "bytes": 28892,
+            "sha256": "aace1f7c4521c357cc91eec99f1384f0a78b02365201e09897cdf29ed34af894",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/iphone-18-pro/0-detail.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-burgundy-202609_AV2?wid=724&hei=540&fmt=jpeg&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVmtqbnQyNWMvcld5Yy9DTnQyVUlQYnd0N0MvN002Q2xTTTlsNDE2S0J6M2h2Q29kcWs4WTl5cjdvUC9sdGZWcmRlVUN5anBMYXArdTZxQXVZNFlaRkdjcy95dXRDa1NDUVdPVmlYeklhNXBmbW94YnYxc1YvNXZ4emJGL0IxNFp3",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              724,
+              540
+            ],
+            "dimensions": [
+              724,
+              540
+            ],
+            "bytes": 51970,
+            "sha256": "11da13ab49d544cb219455f606d1d13378b4a7ddd41ee747b3dc32d28749cfbf",
+            "transform": "resize and WebP"
+          }
+        },
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/iphone-18-pro/1-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-black-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCWEQvUEQ2K0RlZDNJelh6T1hiakdBdytYcDJJakhmeWdzWGE3eWZweldlbU01ZlZDa0xRSGNsZGN2cGtrRCtsV0tMSEdWSm02WG9JS0VxaEpJQnZwSFF4aU04bVBaVGpXenUzcE1tZ0JTTWk",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              940,
+              1112
+            ],
+            "dimensions": [
+              903,
+              903
+            ],
+            "bytes": 19082,
+            "sha256": "7e1d20bf906c1bf6ad6a73eb5708a785d3622644cb5d8dc8aaef5403642f6d01",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/iphone-18-pro/1-detail.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-black-202609_AV2?wid=724&hei=540&fmt=jpeg&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCWEQvUEQ2K0RlZDNJelh6T1hiakdBeUIwVmlobDZUcnBCZWVLZlJ2MWU4Q1orUE1iays0OUh2ZlI4aHRLS0JxTnpNZGEwYVUyTzcvZlg1UkxwTzJQS1c3S256NUR2czJlci9sdjJiZUJXRnk",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              724,
+              540
+            ],
+            "dimensions": [
+              724,
+              540
+            ],
+            "bytes": 34920,
+            "sha256": "3c31069086096f1f4f49fb6721c12c1b6b31c14837a1c7a9bfd93e2e93a140ec",
+            "transform": "resize and WebP"
+          }
+        },
+        "Silver": {
+          "catalog": {
+            "path": "assets/photos/iphone-18-pro/2-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-silver-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVGJOdEdsYjE3KzExOGFjT0NXdW5CRXlFVTNWQ2NHZnVQZ1ZHVERRSkREclQ5NVJ4OStiQklybHZqYkJwOUI0UWdxbzNTY3U5ODZDSkhYT1hNS1JHaWNmOVR5UGFsc2xtOXNhVml5ZmhaTkg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              940,
+              1112
+            ],
+            "dimensions": [
+              903,
+              903
+            ],
+            "bytes": 18354,
+            "sha256": "97c1a62d70f84447e01cbd064525857fdcb572901a6e1840e7aa788c1eb26261",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/iphone-18-pro/2-detail.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-silver-202609_AV2?wid=724&hei=540&fmt=jpeg&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVGJOdEdsYjE3KzExOGFjT0NXdW5CRzFVVXZ0WDBlS281eURIb2h1bGRDYUVrYzZ4aGx2Q085bnhRaVROeFdKVDdrNkxqcEdrM2x6OUZ3Z2JnTllhUU5pTnR1WjBmd3ZFSVQ3ZE5MLzZ4d1Y",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              724,
+              540
+            ],
+            "dimensions": [
+              724,
+              540
+            ],
+            "bytes": 29948,
+            "sha256": "63e08db3534f4bf6acdfef15c9e1a5baa0f42b9da4858c6c4fcb9fd42f186194",
+            "transform": "resize and WebP"
+          }
+        },
+        "Glacier": {
+          "catalog": {
+            "path": "assets/photos/iphone-18-pro/3-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-glacier-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCZFJQQXM4NUJneHhVVGhBeWh4RFRuMmd4MlArR3d3Tzc0cVhQN3J0NEdPb1gyaWxBVG1PRTU2YzhCN2c2emhzWHZ5ZTZTY3RKM0U0VzN2UzRGTGtzQ3BSTWlHRk01TzQ3QWhsMHdBb0NQZkk",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              940,
+              1112
+            ],
+            "dimensions": [
+              903,
+              903
+            ],
+            "bytes": 21978,
+            "sha256": "d09779589c6ec063dff5ff04fc97ad8029db73b377c4d29a1a71e9a33d57ca93",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/iphone-18-pro/3-detail.webp",
+            "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-glacier-202609_AV2?wid=724&hei=540&fmt=jpeg&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCZFJQQXM4NUJneHhVVGhBeWh4RFRuM2tyb3FXRlg0b3ZVam5YYjd6eTV5aTVIZlkyUVhTaG1vWWJFN2NXNUI3d0w2TGhYaGhMVkJpQ2RGWWVURTZNbXlrbHJzaDlGbDZVSEVtV0JJbkdqcW8",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              724,
+              540
+            ],
+            "dimensions": [
+              724,
+              540
+            ],
+            "bytes": 46612,
+            "sha256": "d434b2d5ae9610a8bf897051663c1fbbcf36e982755254dc89efdee7bc721422",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "finish": {
+          "path": "assets/photos/iphone-18-pro/0-detail.webp",
+          "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+          "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-burgundy-202609_AV2?wid=724&hei=540&fmt=jpeg&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVmtqbnQyNWMvcld5Yy9DTnQyVUlQYnd0N0MvN002Q2xTTTlsNDE2S0J6M2h2Q29kcWs4WTl5cjdvUC9sdGZWcmRlVUN5anBMYXArdTZxQXVZNFlaRkdjcy95dXRDa1NDUVdPVmlYeklhNXBmbW94YnYxc1YvNXZ4emJGL0IxNFp3",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            724,
+            540
+          ],
+          "dimensions": [
+            724,
+            540
+          ],
+          "bytes": 51970,
+          "sha256": "11da13ab49d544cb219455f606d1d13378b4a7ddd41ee747b3dc32d28749cfbf",
+          "transform": "resize and WebP"
+        },
+        "display": null
+      }
+    },
+    "galaxy-s26-ultra": {
+      "variants": {
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/galaxy-s26-ultra/0-catalog.webp",
+            "source": "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/",
+            "image_url": "https://images.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/product_color_black_PC.jpg?imbypass=true",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1600,
+              864
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 20606,
+            "sha256": "dfede213865e1ae5ded765e65cf706b4c2fb3ae6dc5320fc5f6a81522eac2d76",
+            "transform": "neutral canvas and WebP"
+          }
+        },
+        "Cobalt Violet": {
+          "catalog": {
+            "path": "assets/photos/galaxy-s26-ultra/1-catalog.webp",
+            "source": "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/",
+            "image_url": "https://images.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/product_color_cobaltViolet_PC.jpg?imbypass=true",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1600,
+              864
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 24650,
+            "sha256": "186bd986e00d936feb7ec9d8dc8be28388bf7f367166a41452a659446d92fa3d",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "pen": {
+          "path": "assets/photos/galaxy-s26-ultra/0-catalog.webp",
+          "source": "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/",
+          "image_url": "https://images.samsung.com/sa_en/smartphones/galaxy-s26-ultra/buy/product_color_black_PC.jpg?imbypass=true",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            1600,
+            864
+          ],
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "bytes": 20606,
+          "sha256": "dfede213865e1ae5ded765e65cf706b4c2fb3ae6dc5320fc5f6a81522eac2d76",
+          "transform": "neutral canvas and WebP"
+        },
+        "camera": null
+      }
+    },
+    "pixel-11-pro": {
+      "variants": {
+        "Obsidian (Matte)": {
+          "catalog": {
+            "path": "assets/photos/pixel-11-pro/0-catalog.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/gpbBXzjLYB_aEpldnNTAhV1i5y9U59wyiopML6Wv3rQ1Mdj_J2CbHwGbscP5UbE4xsgxKoRf2dKSCvwVrScOINc60xXoxKiI055D=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              923,
+              923
+            ],
+            "bytes": 11256,
+            "sha256": "0d03340c1c654dd84111a96974fd2584f5fd08438eae8da230798be8bcd2fe55",
+            "transform": "neutral canvas and WebP"
+          },
+          "front": {
+            "path": "assets/photos/pixel-11-pro/0-front.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/TJ21WGAnWPrkMHf2m_z8io85olkoh-VffMiqdGM8g3wOZHM2qiQfzPCEP7xO29hn6oMZRwCjVdGFYs8BEBZiVFAyugS9xkzoaB4=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              923,
+              923
+            ],
+            "bytes": 53974,
+            "sha256": "0061dc1b84c38b4649d829fb80210bc22cee4ec170505154740c539d62c203fb",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/pixel-11-pro/0-detail.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/sjSjWYnKwS8FSGwd9o0To8oCCf0PJLtnipigVJ08ZRXQXoS2kpvlGOZyoABko2nD2wwc59iWChEx_FPiaF50LFh07kEvRMRxNk8=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              1200,
+              960
+            ],
+            "bytes": 6862,
+            "sha256": "098e9b5241f5b123e48cc963fc046aedacfca7a39dc4fa39e02a64e8033f95f2",
+            "transform": "resize and WebP"
+          }
+        },
+        "Fog": {
+          "catalog": {
+            "path": "assets/photos/pixel-11-pro/1-catalog.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/z9YDvMS3im_9IxTkZrqOpFKbnsR7NwOJ6anTSxUJmuj7MxNPD6D0lZIAXnqGk33QNnI2sEpe1w3kNosJHy8yuZgA85M1BFJXvxA=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              924,
+              924
+            ],
+            "bytes": 10264,
+            "sha256": "c46169cc3b8ffdb8af5b385d457d78273f7876e852e1b2d2d3db00d6fc5d7dcd",
+            "transform": "neutral canvas and WebP"
+          },
+          "front": {
+            "path": "assets/photos/pixel-11-pro/1-front.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/NjsIE4dhO3c3zSHglEJDjKWZlaXS92TnjoUCXyKumttGOzBGauXJSVQtO2xschcmeTz1Y9iniYcG_M3AALDmO1QbD1fL23NSUuY=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              923,
+              923
+            ],
+            "bytes": 50436,
+            "sha256": "a8ecec5f16c8173c00090e15ac877cad0bbcae878746fccfdd3fb4f5c09dcb94",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/pixel-11-pro/1-detail.webp",
+            "source": "https://store.google.com/us/config/pixel_11_pro",
+            "image_url": "https://lh3.googleusercontent.com/U19P3YeP5glUf1V3Z5UK8vwO7lSdA9hAx6A400pBW8Wy06Fblbtzat7S5W9ht-C0Zx8UUa97qzKKQcvYut89TZVJWhX9XbstPuw=w1200",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              960
+            ],
+            "dimensions": [
+              1200,
+              960
+            ],
+            "bytes": 4834,
+            "sha256": "85156116748b63bf0e0c5cb6b26752489a8bfed24a3f8345e995b4771d0021a9",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "form": {
+          "path": "assets/photos/pixel-11-pro/0-detail.webp",
+          "source": "https://store.google.com/us/config/pixel_11_pro",
+          "image_url": "https://lh3.googleusercontent.com/sjSjWYnKwS8FSGwd9o0To8oCCf0PJLtnipigVJ08ZRXQXoS2kpvlGOZyoABko2nD2wwc59iWChEx_FPiaF50LFh07kEvRMRxNk8=w1200",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            1200,
+            960
+          ],
+          "dimensions": [
+            1200,
+            960
+          ],
+          "bytes": 6862,
+          "sha256": "098e9b5241f5b123e48cc963fc046aedacfca7a39dc4fa39e02a64e8033f95f2",
+          "transform": "resize and WebP"
+        }
+      }
+    },
+    "macbook-air-m5": {
+      "variants": {
+        "Sky Blue": {
+          "catalog": {
+            "path": "assets/photos/macbook-air-m5/0-catalog.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_skyblue__eepkvlvjzcia_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 26460,
+            "sha256": "8938947b7937bd9792862a9ea2ab8e3c390a3ce0de51dfbbc0e928b82a5574c8",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "back": {
+            "path": "assets/photos/macbook-air-m5/0-back.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_skyblue__eepkvlvjzcia_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 2332,
+            "sha256": "3bf53eac71d4348d78b8d91949a4435c69ee49a694fbaac4aabb80c036dffcf9",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/macbook-air-m5/0-detail.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_magsafe_skyblue__gii6y9jn1yai_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              960,
+              516
+            ],
+            "dimensions": [
+              960,
+              516
+            ],
+            "bytes": 29970,
+            "sha256": "cf3fa7abeed705176f33c49e026803c5ef95bd4de51e290d355a1366527fb4ab",
+            "transform": "resize and WebP"
+          }
+        },
+        "Silver": {
+          "catalog": {
+            "path": "assets/photos/macbook-air-m5/1-catalog.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_silver__dcf8hwixw2uu_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 26570,
+            "sha256": "e985bea8b3897e846f7ec175ba333a250d2fabee50b77e8ae1c85b3fe864f27f",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "back": {
+            "path": "assets/photos/macbook-air-m5/1-back.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_silver__dcf8hwixw2uu_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 2288,
+            "sha256": "0dd93792822bd2591cc908e536d466fece94c7d9d9f5cfe0d5a091a191725d8e",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/macbook-air-m5/1-detail.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_magsafe_silver__cs8q03j5sve6_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              960,
+              516
+            ],
+            "dimensions": [
+              960,
+              516
+            ],
+            "bytes": 27120,
+            "sha256": "d8c4e8e0e409ff8596de33097c5ed3d5e119fe04eb32dc00b8ba30d00d5c89a2",
+            "transform": "resize and WebP"
+          }
+        },
+        "Midnight": {
+          "catalog": {
+            "path": "assets/photos/macbook-air-m5/2-catalog.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_midnight__fvf2p6124tqq_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 26616,
+            "sha256": "4e518e106f3ed98e56096d2ae6e67fa76277b94bbb86befdfab2751d02935a38",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "back": {
+            "path": "assets/photos/macbook-air-m5/2-back.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_midnight__fvf2p6124tqq_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 2542,
+            "sha256": "9dbb3d426b525ab4a393a58360b3f73cf15417c6307826b48422e6730283a41a",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/macbook-air-m5/2-detail.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_magsafe_midnight__d7pgfcooswmu_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              960,
+              516
+            ],
+            "dimensions": [
+              960,
+              516
+            ],
+            "bytes": 18274,
+            "sha256": "8d1924f91e6baaa505f64b1602b564c67cc859fe0a7ca3f558ddd6c8670a5600",
+            "transform": "resize and WebP"
+          }
+        },
+        "Starlight": {
+          "catalog": {
+            "path": "assets/photos/macbook-air-m5/3-catalog.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_starlight__dtojfd6ibywm_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 30144,
+            "sha256": "d3f9a2e2adacf5c05537c5f38a6e5eed8632da3fa0cdebf2c0e2aa1a9b54ea40",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "back": {
+            "path": "assets/photos/macbook-air-m5/3-back.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_starlight__dtojfd6ibywm_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              504,
+              876
+            ],
+            "dimensions": [
+              638,
+              638
+            ],
+            "bytes": 2650,
+            "sha256": "8adacb49a23a58c3581ab365b079a563ec5ba169afe67e1a56b678e1e2be99a7",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/macbook-air-m5/3-detail.webp",
+            "source": "https://www.apple.com/macbook-air/",
+            "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_magsafe_starlight__zdcyiyigbpue_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              960,
+              516
+            ],
+            "dimensions": [
+              960,
+              516
+            ],
+            "bytes": 28854,
+            "sha256": "77ce340a7ed6128896b64dec790c027528adf45f2dc6ba9aac8b1226c5145992",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "mobility": {
+          "path": "assets/photos/macbook-air-m5/0-detail.webp",
+          "source": "https://www.apple.com/macbook-air/",
+          "image_url": "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_magsafe_skyblue__gii6y9jn1yai_large_2x.jpg",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            960,
+            516
+          ],
+          "dimensions": [
+            960,
+            516
+          ],
+          "bytes": 29970,
+          "sha256": "cf3fa7abeed705176f33c49e026803c5ef95bd4de51e290d355a1366527fb4ab",
+          "transform": "resize and WebP"
+        },
+        "display": null
+      }
+    },
+    "zenbook-a14-ux3407na": {
+      "variants": {
+        "Zabriskie Beige": {
+          "catalog": {
+            "path": "assets/photos/zenbook-a14-ux3407na/0-catalog.webp",
+            "source": "https://www.asus.com/sa-en/laptops/for-home/zenbook/asus-zenbook-a14-ux3407/",
+            "image_url": "https://dlcdnwebimgs.asus.com/gain/222d0b00-6b74-4f9a-b6e0-ff764aba9b3c/",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2400,
+              2400
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 87754,
+            "sha256": "7db80da6342fea96fbbb44ba0993fdf42e6f91ca636a2800a549df7f62c72b4d",
+            "transform": "neutral canvas and WebP"
+          },
+          "back": {
+            "path": "assets/photos/zenbook-a14-ux3407na/0-back.webp",
+            "source": "https://www.asus.com/sa-en/laptops/for-home/zenbook/asus-zenbook-a14-ux3407/",
+            "image_url": "https://dlcdnwebimgs.asus.com/gain/1b93ecad-5de1-4bc6-bdcc-c2da53bc33df/",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2400,
+              2400
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 33742,
+            "sha256": "85409809d6d509cfb3f3c81334b4a8b297642621cfe0a54e8e36a5c00062204a",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/zenbook-a14-ux3407na/0-detail.webp",
+            "source": "https://www.asus.com/sa-en/laptops/for-home/zenbook/asus-zenbook-a14-ux3407/",
+            "image_url": "https://dlcdnwebimgs.asus.com/gain/dc024e21-8725-49d0-8f12-02ccfe799584/",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2400,
+              2400
+            ],
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 81208,
+            "sha256": "bf136a5115d5eec1c7f5fefec50ad40e873476f345ba0994a6e7e444644f7c3d",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "display": {
+          "path": "assets/photos/zenbook-a14-ux3407na/0-detail.webp",
+          "source": "https://www.asus.com/sa-en/laptops/for-home/zenbook/asus-zenbook-a14-ux3407/",
+          "image_url": "https://dlcdnwebimgs.asus.com/gain/dc024e21-8725-49d0-8f12-02ccfe799584/",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            2400,
+            2400
+          ],
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "bytes": 81208,
+          "sha256": "bf136a5115d5eec1c7f5fefec50ad40e873476f345ba0994a6e7e444644f7c3d",
+          "transform": "resize and WebP"
+        },
+        "motion": null
+      }
+    },
+    "thinkpad-x1-carbon-gen14": {
+      "variants": {
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/thinkpad-x1-carbon-gen14/0-catalog.webp",
+            "source": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159",
+            "image_url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpad-x1-carbon-gen-14-aura-edition-14-intel-hero.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              584,
+              584
+            ],
+            "dimensions": [
+              680,
+              680
+            ],
+            "bytes": 25076,
+            "sha256": "94ef32fb723db38a355eb439287a5e7fe92722f7d50a04e979deab2f285cf021",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "mobility": {
+          "path": "assets/photos/thinkpad-x1-carbon-gen14/0-catalog.webp",
+          "source": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159",
+          "image_url": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-x1-series/len101t0159/thinkpad-x1-carbon-gen-14-aura-edition-14-intel-hero.png",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            584,
+            584
+          ],
+          "dimensions": [
+            680,
+            680
+          ],
+          "bytes": 25076,
+          "sha256": "94ef32fb723db38a355eb439287a5e7fe92722f7d50a04e979deab2f285cf021",
+          "transform": "neutral canvas and WebP"
+        },
+        "display": null
+      }
+    },
+    "dell-xps-14-da14260": {
+      "variants": {
+        "Graphite": {
+          "catalog": {
+            "path": "assets/photos/dell-xps-14-da14260/0-catalog.webp",
+            "source": "https://www.dell.com/en-us/shop/laptop-computers/scr/laptop/appref%3Ddark-grey-color-options",
+            "image_url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-14-da14260/media-gallery/touch/laptop-da14260t-gray-gallery-2.psd?fmt=png-alpha&hei=804&pscan=auto&qlt=100%2C0&resMode=sharp2&scl=1&size=841%2C804&wid=841",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              841,
+              804
+            ],
+            "dimensions": [
+              1065,
+              1065
+            ],
+            "bytes": 45636,
+            "sha256": "01cd1dd28b3a684484ba4409750e19d93ce8f800e7363c9329a302f760971faf",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/dell-xps-14-da14260/0-detail.webp",
+            "source": "https://www.dell.com/en-us/shop/dell-laptops/xps-14-laptop-2026/spd/xps-da14260-laptop",
+            "image_url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-14-da14260/pdp/xps-14-pdp-mod-craftmanship.psd?fmt=jpg&hei=1000&wid=1000",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1000,
+              1000
+            ],
+            "dimensions": [
+              1000,
+              1000
+            ],
+            "bytes": 45218,
+            "sha256": "e2c3ffbf7b006e2df4a0a6e93635ebbcef927b4b3253bce313fa35ad91f30898",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "form": {
+          "path": "assets/photos/dell-xps-14-da14260/0-detail.webp",
+          "source": "https://www.dell.com/en-us/shop/dell-laptops/xps-14-laptop-2026/spd/xps-da14260-laptop",
+          "image_url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-14-da14260/pdp/xps-14-pdp-mod-craftmanship.psd?fmt=jpg&hei=1000&wid=1000",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            1000,
+            1000
+          ],
+          "dimensions": [
+            1000,
+            1000
+          ],
+          "bytes": 45218,
+          "sha256": "e2c3ffbf7b006e2df4a0a6e93635ebbcef927b4b3253bce313fa35ad91f30898",
+          "transform": "resize and WebP"
+        }
+      }
+    },
+    "ipad-air-m4": {
+      "variants": {
+        "Blue": {
+          "catalog": {
+            "path": "assets/photos/ipad-air-m4/0-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-ipad/ipad-air",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-blue-wifi?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1713820130255",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              5120,
+              2880
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 63730,
+            "sha256": "44f8b40dc74225d893029ded39544a2deb692414b1f8b65aadf9633fbf89d94f",
+            "transform": "neutral canvas and WebP"
+          }
+        },
+        "Space Gray": {
+          "catalog": {
+            "path": "assets/photos/ipad-air-m4/1-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-ipad/ipad-air",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-space-gray-wifi?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1713820129982",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              5120,
+              2880
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 52400,
+            "sha256": "caf9ecbaef0e1c9ace4ec84ea804458a1f348a6b5b94a7442402a15caf510bd2",
+            "transform": "neutral canvas and WebP"
+          }
+        },
+        "Starlight": {
+          "catalog": {
+            "path": "assets/photos/ipad-air-m4/2-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-ipad/ipad-air",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-starlight-wifi?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1713820129979",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              5120,
+              2880
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 60342,
+            "sha256": "84933d33e19bde71a8928cd14d3206f269d3759d14bb6081a4d022f83bf34bc3",
+            "transform": "neutral canvas and WebP"
+          }
+        },
+        "Purple": {
+          "catalog": {
+            "path": "assets/photos/ipad-air-m4/3-catalog.webp",
+            "source": "https://www.apple.com/shop/buy-ipad/ipad-air",
+            "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-purple-wifi?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1713820129234",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              5120,
+              2880
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 60140,
+            "sha256": "c48145fae859aa5627367260ee7d06b394499adda7904f554f39083a817e7964",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "canvas": {
+          "path": "assets/photos/ipad-air-m4/0-catalog.webp",
+          "source": "https://www.apple.com/shop/buy-ipad/ipad-air",
+          "image_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-blue-wifi?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1713820130255",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            5120,
+            2880
+          ],
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "bytes": 63730,
+          "sha256": "44f8b40dc74225d893029ded39544a2deb692414b1f8b65aadf9633fbf89d94f",
+          "transform": "neutral canvas and WebP"
+        },
+        "form": null
+      }
+    },
+    "galaxy-tab-s12-plus": {
+      "variants": {
+        "Silver": {
+          "catalog": {
+            "path": "assets/photos/galaxy-tab-s12-plus/0-catalog.webp",
+            "source": "https://www.samsung.com/sa_en/tablets/galaxy-tab-s/galaxy-tab-s12-plus-silver-256gb-sm-x840nzsamea/",
+            "image_url": "https://images.samsung.com/is/image/samsung/p6pim/sa_en/sm-x840nzsamea/gallery/sa-en-galaxy-tab-s12-plus-sm-x840-sm-x840nzsamea-thumb-554679497?$650_519_PNG$",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              650,
+              519
+            ],
+            "dimensions": [
+              480,
+              480
+            ],
+            "bytes": 6060,
+            "sha256": "4b34dd4c285db940469079bb293ea5893ee147906cc87d22f38466143e96c3c1",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "pen": {
+          "path": "assets/photos/galaxy-tab-s12-plus/0-catalog.webp",
+          "source": "https://www.samsung.com/sa_en/tablets/galaxy-tab-s/galaxy-tab-s12-plus-silver-256gb-sm-x840nzsamea/",
+          "image_url": "https://images.samsung.com/is/image/samsung/p6pim/sa_en/sm-x840nzsamea/gallery/sa-en-galaxy-tab-s12-plus-sm-x840-sm-x840nzsamea-thumb-554679497?$650_519_PNG$",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            650,
+            519
+          ],
+          "dimensions": [
+            480,
+            480
+          ],
+          "bytes": 6060,
+          "sha256": "4b34dd4c285db940469079bb293ea5893ee147906cc87d22f38466143e96c3c1",
+          "transform": "neutral canvas and WebP"
+        },
+        "display": null
+      }
+    },
+    "apple-watch-series-12": {
+      "variants": {
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/apple-watch-series-12/0-catalog.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/specs/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/specs/materials_and_finish_aluminum__4deruyccb2aa_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1152,
+              284
+            ],
+            "dimensions": [
+              480,
+              480
+            ],
+            "bytes": 8452,
+            "sha256": "670256579c2ef5f256d321518fde07dc21b89358731af89e621c6f839ba000f6",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/apple-watch-series-12/0-detail.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/overview/product-viewer/product_finishes_aluminum_black__ebajxwacb88y_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2880,
+              1520
+            ],
+            "dimensions": [
+              1800,
+              950
+            ],
+            "bytes": 27252,
+            "sha256": "835daeaaa47828aeda18fbdcd3a8fd8babe4711e8b7e274c2191804a8eab99be",
+            "transform": "resize and WebP"
+          }
+        },
+        "Space Gray": {
+          "catalog": {
+            "path": "assets/photos/apple-watch-series-12/1-catalog.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/specs/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/specs/materials_and_finish_aluminum__4deruyccb2aa_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1152,
+              284
+            ],
+            "dimensions": [
+              480,
+              480
+            ],
+            "bytes": 9082,
+            "sha256": "5b5423074bf2204e9ab354623ac45fe13eba9ef608455ccd3791aedf64e56751",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/apple-watch-series-12/1-detail.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/overview/product-viewer/product_finishes_aluminum_space_gray__d83ign704owi_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2880,
+              1520
+            ],
+            "dimensions": [
+              1800,
+              950
+            ],
+            "bytes": 36814,
+            "sha256": "e5f15a9fdd815c3a5d7c0496b3673f9d7a82a22ab41e94185c1660842d6f1acf",
+            "transform": "resize and WebP"
+          }
+        },
+        "Light Gold": {
+          "catalog": {
+            "path": "assets/photos/apple-watch-series-12/2-catalog.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/specs/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/specs/materials_and_finish_aluminum__4deruyccb2aa_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1152,
+              284
+            ],
+            "dimensions": [
+              480,
+              480
+            ],
+            "bytes": 11054,
+            "sha256": "f15c4f8d661cb74b3f83596adddad8176925a617cc9d79806ff2ed7af5a87b63",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/apple-watch-series-12/2-detail.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/overview/product-viewer/product_finishes_aluminum_light_gold__cr815xqxzoia_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2880,
+              1520
+            ],
+            "dimensions": [
+              1800,
+              950
+            ],
+            "bytes": 45128,
+            "sha256": "cd3a4ef10802d88ee5d89b9f5cc43db0eb7f5ccd55c8d29d54544709c0c051fd",
+            "transform": "resize and WebP"
+          }
+        },
+        "Dark Bronze": {
+          "catalog": {
+            "path": "assets/photos/apple-watch-series-12/3-catalog.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/specs/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/specs/materials_and_finish_aluminum__4deruyccb2aa_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1152,
+              284
+            ],
+            "dimensions": [
+              480,
+              480
+            ],
+            "bytes": 10422,
+            "sha256": "aef334d2fc69672887c68499843fe69d85a00882cef52d3353ad708305380032",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/apple-watch-series-12/3-detail.webp",
+            "source": "https://www.apple.com/apple-watch-series-12/",
+            "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/overview/product-viewer/product_finishes_aluminum_dark_bronze__cn6ty9h5yliu_large_2x.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2880,
+              1520
+            ],
+            "dimensions": [
+              1800,
+              950
+            ],
+            "bytes": 55604,
+            "sha256": "24199668f10cabee652e1d56584d758c6c8a8766cdde11402f8fc4a5413e0680",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "design": {
+          "path": "assets/photos/apple-watch-series-12/0-detail.webp",
+          "source": "https://www.apple.com/apple-watch-series-12/",
+          "image_url": "https://www.apple.com/v/apple-watch-series-12/b/images/overview/product-viewer/product_finishes_aluminum_black__ebajxwacb88y_large_2x.jpg",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            2880,
+            1520
+          ],
+          "dimensions": [
+            1800,
+            950
+          ],
+          "bytes": 27252,
+          "sha256": "835daeaaa47828aeda18fbdcd3a8fd8babe4711e8b7e274c2191804a8eab99be",
+          "transform": "resize and WebP"
+        }
+      }
+    },
+    "garmin-venu-4": {
+      "variants": {
+        "Slate / Black": {
+          "catalog": {
+            "path": "assets/photos/garmin-venu-4/0-catalog.webp",
+            "source": "https://www.garmin.com/en-US/p/1614061/",
+            "image_url": "https://res.garmin.com/en/products/010-03014-00/v/cf-lg.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              600,
+              600
+            ],
+            "dimensions": [
+              667,
+              667
+            ],
+            "bytes": 21580,
+            "sha256": "e3974c6f60a2336c18de390aa4a08ff8cc2b7c7d2582814371b16ae0b16aff6c",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "activity": {
+          "path": "assets/photos/garmin-venu-4/0-catalog.webp",
+          "source": "https://www.garmin.com/en-US/p/1614061/",
+          "image_url": "https://res.garmin.com/en/products/010-03014-00/v/cf-lg.jpg",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            600,
+            600
+          ],
+          "dimensions": [
+            667,
+            667
+          ],
+          "bytes": 21580,
+          "sha256": "e3974c6f60a2336c18de390aa4a08ff8cc2b7c7d2582814371b16ae0b16aff6c",
+          "transform": "neutral canvas and WebP"
+        },
+        "battery": null
+      }
+    },
+    "sony-wh-1000xm6": {
+      "variants": {
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/sony-wh-1000xm6/0-catalog.webp",
+            "source": "https://www.sony.jp/CorporateCruise/Press/202505/25-0516/",
+            "image_url": "https://www.sony.jp/CorporateCruise/Press/202505/25-0516/images/img_001.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              800,
+              454
+            ],
+            "dimensions": [
+              524,
+              524
+            ],
+            "bytes": 6708,
+            "sha256": "3c5e6410b2fdde1a2c5ab6bfca00a030dd5b299834219feb5da8fe53e6d76df5",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          },
+          "detail": {
+            "path": "assets/photos/sony-wh-1000xm6/0-detail.webp",
+            "source": "https://www.sony.jp/headphone/products/WH-1000XM6/",
+            "image_url": "https://www.sony.jp/products/picture/y_WH-1000XM6_005.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1200,
+              450
+            ],
+            "dimensions": [
+              1200,
+              450
+            ],
+            "bytes": 21360,
+            "sha256": "50be8f4973d392f86f880fd5c0f0fa1b381a9f8d5a794ab08127a6055162e584",
+            "transform": "resize and WebP"
+          }
+        },
+        "Platinum Silver": {
+          "catalog": {
+            "path": "assets/photos/sony-wh-1000xm6/1-catalog.webp",
+            "source": "https://www.sony.jp/CorporateCruise/Press/202505/25-0516/",
+            "image_url": "https://www.sony.jp/CorporateCruise/Press/202505/25-0516/images/img_001.jpg",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              800,
+              454
+            ],
+            "dimensions": [
+              522,
+              522
+            ],
+            "bytes": 4806,
+            "sha256": "ba9f0f746af5547dd110cc0681164846a265cf2fe61107aa3d491b76bc18ea17",
+            "transform": "crop to individual view; neutral canvas; WebP"
+          }
+        }
+      },
+      "features": {
+        "quiet": {
+          "path": "assets/photos/sony-wh-1000xm6/0-detail.webp",
+          "source": "https://www.sony.jp/headphone/products/WH-1000XM6/",
+          "image_url": "https://www.sony.jp/products/picture/y_WH-1000XM6_005.jpg",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            1200,
+            450
+          ],
+          "dimensions": [
+            1200,
+            450
+          ],
+          "bytes": 21360,
+          "sha256": "50be8f4973d392f86f880fd5c0f0fa1b381a9f8d5a794ab08127a6055162e584",
+          "transform": "resize and WebP"
+        },
+        "comfort": null
+      }
+    },
+    "airpods-pro-3": {
+      "variants": {
+        "White": {
+          "catalog": {
+            "path": "assets/photos/airpods-pro-3/0-catalog.webp",
+            "source": "https://www.apple.com/airpods-pro/",
+            "image_url": "https://www.apple.com/v/airpods-pro/t/images/overview/battery/case__b87ou7jna9de_large_2x.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              1056,
+              1144
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 21298,
+            "sha256": "286e5d7ab44cd6557113deab159dafa880743ec0efd63622138331a85126504b",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/airpods-pro-3/0-detail.webp",
+            "source": "https://www.apple.com/airpods-pro/",
+            "image_url": "https://www.apple.com/v/airpods-pro/t/images/overview/audio-performance/audio_airpods_pro_pair__v28g95nj97mq_large_2x.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2108,
+              2000
+            ],
+            "dimensions": [
+              1581,
+              1500
+            ],
+            "bytes": 41646,
+            "sha256": "325e00521395102efed0555de60199488cf3f87b6d6a05b9def8c77778284e8a",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "quiet": {
+          "path": "assets/photos/airpods-pro-3/0-detail.webp",
+          "source": "https://www.apple.com/airpods-pro/",
+          "image_url": "https://www.apple.com/v/airpods-pro/t/images/overview/audio-performance/audio_airpods_pro_pair__v28g95nj97mq_large_2x.png",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            2108,
+            2000
+          ],
+          "dimensions": [
+            1581,
+            1500
+          ],
+          "bytes": 41646,
+          "sha256": "325e00521395102efed0555de60199488cf3f87b6d6a05b9def8c77778284e8a",
+          "transform": "resize and WebP"
+        },
+        "case": null
+      }
+    },
+    "mx-master-4": {
+      "variants": {
+        "Graphite": {
+          "catalog": {
+            "path": "assets/photos/mx-master-4/0-catalog.webp",
+            "source": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007629",
+            "image_url": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-3qtr-angle-gallery-8.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2500,
+              2160
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 114304,
+            "sha256": "766aab4bca83754a2e42d741f8827aa13e96b0aac1aec4b41088abed189d6245",
+            "transform": "neutral canvas and WebP"
+          },
+          "front": {
+            "path": "assets/photos/mx-master-4/0-front.webp",
+            "source": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007629",
+            "image_url": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-front-angle-gallery-9.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2500,
+              2160
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 30856,
+            "sha256": "0690f163f61513cc52f01f590c174fa22fda44cd606ca46131c797b747e32f29",
+            "transform": "neutral canvas and WebP"
+          },
+          "detail": {
+            "path": "assets/photos/mx-master-4/0-detail.webp",
+            "source": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007629",
+            "image_url": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-profile-angle-gallery-11.png",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2500,
+              2160
+            ],
+            "dimensions": [
+              1736,
+              1500
+            ],
+            "bytes": 61070,
+            "sha256": "2c6320f3f96f25ee8ccde75446e052e780cb29774667f9bd121d6f1a17260d9d",
+            "transform": "resize and WebP"
+          }
+        }
+      },
+      "features": {
+        "comfort": {
+          "path": "assets/photos/mx-master-4/0-detail.webp",
+          "source": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007629",
+          "image_url": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-profile-angle-gallery-11.png",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            2500,
+            2160
+          ],
+          "dimensions": [
+            1736,
+            1500
+          ],
+          "bytes": 61070,
+          "sha256": "2c6320f3f96f25ee8ccde75446e052e780cb29774667f9bd121d6f1a17260d9d",
+          "transform": "resize and WebP"
+        }
+      }
+    },
+    "anker-prime-26k-300w": {
+      "variants": {
+        "Black": {
+          "catalog": {
+            "path": "assets/photos/anker-prime-26k-300w/0-catalog.webp",
+            "source": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
+            "image_url": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110AH11_Richimage_TD01_US_V1_41ed3782-6e72-4335-8e1b-41b2fa7b7d35.png?v=1759116527",
+            "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+            "origin": "web_photo",
+            "original_dimensions": [
+              2000,
+              2000
+            ],
+            "dimensions": [
+              1200,
+              1200
+            ],
+            "bytes": 26090,
+            "sha256": "4b160b184e42b0579133a8caa6ec307757d20f688bbadeb2e2ca34fee2240419",
+            "transform": "neutral canvas and WebP"
+          }
+        }
+      },
+      "features": {
+        "power": {
+          "path": "assets/photos/anker-prime-26k-300w/0-catalog.webp",
+          "source": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
+          "image_url": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110AH11_Richimage_TD01_US_V1_41ed3782-6e72-4335-8e1b-41b2fa7b7d35.png?v=1759116527",
+          "license": "Manufacturer-owned; private academic demo only, public redistribution rights unverified",
+          "origin": "web_photo",
+          "original_dimensions": [
+            2000,
+            2000
+          ],
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "bytes": 26090,
+          "sha256": "4b160b184e42b0579133a8caa6ec307757d20f688bbadeb2e2ca34fee2240419",
+          "transform": "neutral canvas and WebP"
+        }
+      }
+    }
+  },
+  "home": {
+    "heroes": {
+      "smartphones": {
+        "path": "assets/photos/home/heroes-smartphones.webp",
+        "source": "https://images.unsplash.com/photo-1769594362058-d561f024a235?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1769594362058-d561f024a235?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1350
+        ],
+        "dimensions": [
+          1800,
+          1350
+        ],
+        "bytes": 74718,
+        "sha256": "3b758580627e1cb0f8a608c7141564b92288a6a501eed07ebd67032961cdd68f",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/two-cell-phones-side-by-side-on-a-black-surface-qktjnwRZNR4"
+      },
+      "laptops": {
+        "path": "assets/photos/home/heroes-laptops.webp",
+        "source": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1200
+        ],
+        "dimensions": [
+          1800,
+          1200
+        ],
+        "bytes": 36800,
+        "sha256": "8179138c840cd9ac950a5760794ea888824f65a9c705121670466fccdc230f22",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/s/photos/laptop-back"
+      },
+      "accessories": {
+        "path": "assets/photos/home/heroes-accessories.webp",
+        "source": "https://images.unsplash.com/photo-1613629758552-443027994609?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1613629758552-443027994609?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          2250
+        ],
+        "dimensions": [
+          1200,
+          1500
+        ],
+        "bytes": 29220,
+        "sha256": "fda8f1e8a538d7981db8a0508744243bfdd9b60fb61dbda8a590e86574dc4bef",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/black-wireless-headphones-on-white-table-6jMXHpbpL0M"
+      }
+    },
+    "categories": {
+      "smartphones": {
+        "path": "assets/photos/home/categories-smartphones.webp",
+        "source": "https://images.unsplash.com/photo-1706300896410-73677aacc871?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1706300896410-73677aacc871?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          2400
+        ],
+        "dimensions": [
+          1125,
+          1500
+        ],
+        "bytes": 35626,
+        "sha256": "b7e984920af53f1fca917ace2752dd5fded7c1d43ff9bf1bf8a40922f81f9e29",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/JmMbEnqKqOc"
+      },
+      "laptops": {
+        "path": "assets/photos/home/categories-laptops.webp",
+        "source": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1200
+        ],
+        "dimensions": [
+          1800,
+          1200
+        ],
+        "bytes": 36800,
+        "sha256": "8179138c840cd9ac950a5760794ea888824f65a9c705121670466fccdc230f22",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/s/photos/laptop-back"
+      },
+      "tablets": {
+        "path": "assets/photos/home/categories-tablets.webp",
+        "source": "https://images.unsplash.com/photo-1527698266440-12104e498b76?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1527698266440-12104e498b76?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1200
+        ],
+        "dimensions": [
+          1800,
+          1200
+        ],
+        "bytes": 32502,
+        "sha256": "95727b0798ccee089dffd0a96648a37d4b9b0a5b83e8d06b224c7cfbcb0351e5",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/space-gray-ipad-with-apple-pencil-with-white-and-black-pinstriped-background-4xHgz_ZllQs"
+      },
+      "wearables": {
+        "path": "assets/photos/home/categories-wearables.webp",
+        "source": "https://images.unsplash.com/photo-1639575003095-d55df63b97be?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1639575003095-d55df63b97be?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          2701
+        ],
+        "dimensions": [
+          1000,
+          1500
+        ],
+        "bytes": 11730,
+        "sha256": "37aeedf1e5d03f0906dbb5c4390349fd4664be01648bb282e7d51bf37e9d7080",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/an-apple-watch-with-the-time-displayed-on-it-EPO3LBMQJ3w"
+      },
+      "accessories": {
+        "path": "assets/photos/home/categories-accessories.webp",
+        "source": "https://images.unsplash.com/photo-1613629758552-443027994609?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1613629758552-443027994609?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          2250
+        ],
+        "dimensions": [
+          1200,
+          1500
+        ],
+        "bytes": 29220,
+        "sha256": "fda8f1e8a538d7981db8a0508744243bfdd9b60fb61dbda8a590e86574dc4bef",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/black-wireless-headphones-on-white-table-6jMXHpbpL0M"
+      }
+    },
+    "editorial": {
+      "laptops": {
+        "path": "assets/photos/home/editorial-laptops.webp",
+        "source": "https://images.unsplash.com/photo-1619972898592-5de4b1c68025?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1619972898592-5de4b1c68025?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1013
+        ],
+        "dimensions": [
+          1800,
+          1013
+        ],
+        "bytes": 57594,
+        "sha256": "f456e4f644dc3f42e563d42cbacd9f7d7d5b902b42ff4da608aae002924d806e",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/s/photos/black-desk"
+      },
+      "accessories": {
+        "path": "assets/photos/home/editorial-accessories.webp",
+        "source": "https://images.unsplash.com/photo-1636462061046-33ffdc7a0993?auto=format&fit=max&w=1800&q=85",
+        "image_url": "https://images.unsplash.com/photo-1636462061046-33ffdc7a0993?auto=format&fit=max&w=1800&q=85",
+        "license": "Unsplash License (https://unsplash.com/license); exact photographer/subject rights not independently confirmed",
+        "origin": "web_photo",
+        "original_dimensions": [
+          1800,
+          1200
+        ],
+        "dimensions": [
+          1800,
+          1200
+        ],
+        "bytes": 58622,
+        "sha256": "caa7562db9f831e790d310f9b924b0bc1ad99dd3137372baea912f890cecb1e2",
+        "transform": "resize and WebP",
+        "discovery_page": "https://unsplash.com/photos/a-person-holding-a-box-with-a-cell-phone-in-it-Ieqk8rP1sv8"
+      }
+    }
+  },
+  "category_pages": {
+    "smartphones": {
+      "path": "assets/photos/category-pages/smartphones.webp",
+      "source": "OpenAI image generation — original Voltix editorial concept, 2026-12-19",
+      "source_file": "exec-b09e4c47-2b9e-4bc3-b03e-96695b3f7ba5.png",
+      "license": "Generated category concept; intended for Voltix project, not a manufacturer photograph or specific model representation",
+      "origin": "generated_category_concept",
+      "description": "Generic graphite smartphone on slate stone",
+      "original_dimensions": [
+        1942,
+        809
+      ],
+      "dimensions": [
+        1600,
+        667
+      ],
+      "bytes": 190882,
+      "sha256": "6b345504d97b84c134b7c5e85e4fc7b89b227efaa7400b75e33e24a87b5102dc",
+      "transform": "resize and encode WebP"
+    },
+    "laptops": {
+      "path": "assets/photos/category-pages/laptops.webp",
+      "source": "OpenAI image generation — original Voltix editorial concept, 2026-12-19",
+      "source_file": "exec-4b4813dd-5ecc-4633-a7b4-dbbb404c4692.png",
+      "license": "Generated category concept; intended for Voltix project, not a manufacturer photograph or specific model representation",
+      "origin": "generated_category_concept",
+      "description": "Generic silver laptop in a warm architectural workspace",
+      "original_dimensions": [
+        1942,
+        809
+      ],
+      "dimensions": [
+        1600,
+        667
+      ],
+      "bytes": 94900,
+      "sha256": "0c4f7e095f23a34e83b3d527da41e7c7a2d6e0cedac0bafc0ce92f7215c1c272",
+      "transform": "resize and encode WebP"
+    },
+    "tablets": {
+      "path": "assets/photos/category-pages/tablets.webp",
+      "source": "OpenAI image generation — original Voltix editorial concept, 2026-12-19",
+      "source_file": "exec-3d234544-17d7-4134-b1a7-05a1fbd0a3da.png",
+      "license": "Generated category concept; intended for Voltix project, not a manufacturer photograph or specific model representation",
+      "origin": "generated_category_concept",
+      "description": "Generic tablet with a stylus on warm stone",
+      "original_dimensions": [
+        1942,
+        809
+      ],
+      "dimensions": [
+        1600,
+        667
+      ],
+      "bytes": 100244,
+      "sha256": "cc973fa59f48016ac7da433eefb8c7b3ceac7b2721ae98d585be0778944ce28d",
+      "transform": "resize and encode WebP"
+    },
+    "wearables": {
+      "path": "assets/photos/category-pages/wearables.webp",
+      "source": "OpenAI image generation — original Voltix editorial concept, 2026-12-19",
+      "source_file": "exec-a76fdf79-c47c-479f-bf01-53d9383f2f06.png",
+      "license": "Generated category concept; intended for Voltix project, not a manufacturer photograph or specific model representation",
+      "origin": "generated_category_concept",
+      "description": "Generic black smartwatch resting on dark stone",
+      "original_dimensions": [
+        1942,
+        809
+      ],
+      "dimensions": [
+        1600,
+        667
+      ],
+      "bytes": 62510,
+      "sha256": "b452bce30a4ed13f3b1a9376328a90fc018b90a4872f06e6290e222e3f342148",
+      "transform": "resize and encode WebP"
+    },
+    "accessories": {
+      "path": "assets/photos/category-pages/accessories.webp",
+      "source": "OpenAI image generation — original Voltix editorial concept, 2026-12-19",
+      "source_file": "exec-ec9f81b5-949a-4733-93a1-83be2cfb7200.png",
+      "license": "Generated category concept; intended for Voltix project, not a manufacturer photograph or specific model representation",
+      "origin": "generated_category_concept",
+      "description": "Generic graphite headphones on grey concrete",
+      "original_dimensions": [
+        1942,
+        809
+      ],
+      "dimensions": [
+        1600,
+        667
+      ],
+      "bytes": 60972,
+      "sha256": "c1a7eb3e19eec8f274efc00286e8625812acfba23468a8a7f2e1516931adb82d",
+      "transform": "resize and encode WebP"
+    }
+  }
+}

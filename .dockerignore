@@ -1,0 +1,12 @@
+.git
+runtime
+__pycache__
+**/__pycache__
+tests
+docs
+.env
+*.zip
+.ruff_cache/
+.coverage*
+benchmarks
+*.ps1

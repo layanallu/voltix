@@ -1,4 +1,0 @@
-usage: benchmark.py [-h] [--execute] [--models MODELS]
-                    [--seeds SEEDS [SEEDS ...]] [--repeats REPEATS] [--smoke]
-                    [--max-recorded-cost MAX_RECORDED_COST] [--out OUT]
-benchmark.py: error: OPENROUTER_API_KEY missing; no inference attempted.

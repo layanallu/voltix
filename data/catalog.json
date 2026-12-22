@@ -1,0 +1,2228 @@
+{
+  "products": [
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "brand": "Apple",
+      "category": "smartphones",
+      "price": 4699,
+      "description": [
+        "An aluminum unibody smartphone with a 6.3-inch OLED display.",
+        "هاتف بهيكل ألمنيوم موحّد وشاشة OLED بحجم 6.3 إنش."
+      ],
+      "colors": [
+        {
+          "en": "Burgundy",
+          "ar": "عنابي",
+          "hex": "#733548"
+        },
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#262626"
+        },
+        {
+          "en": "Silver",
+          "ar": "فضي",
+          "hex": "#dddcd7"
+        },
+        {
+          "en": "Glacier",
+          "ar": "جليدي",
+          "hex": "#bfd4df"
+        }
+      ],
+      "options": [
+        {
+          "label": "256 GB",
+          "delta": 0
+        },
+        {
+          "label": "512 GB",
+          "delta": 350
+        },
+        {
+          "label": "1 TB",
+          "delta": 700
+        },
+        {
+          "label": "2 TB",
+          "delta": 1050
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "6.3″ OLED"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "A20 Pro"
+        },
+        {
+          "en": "Main camera",
+          "ar": "الكاميرا الرئيسية",
+          "value": "48 MP Fusion"
+        },
+        {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث",
+          "value": "Up to 120 Hz"
+        },
+        {
+          "en": "Weight",
+          "ar": "الوزن",
+          "value": "211 g"
+        }
+      ],
+      "source": "https://support.apple.com/en-asia/148590",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "finish",
+          "icon": "frame",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Aluminum unibody",
+            "هيكل ألمنيوم موحّد"
+          ],
+          "body": [
+            "A continuous aluminum body with Ceramic Shield 2 on the front.",
+            "هيكل ألمنيوم متصل مع Ceramic Shield 2 في الواجهة."
+          ],
+          "marketing": [
+            "A new form. Refined for every day.",
+            "تصميم جديد بتفاصيل متقنة."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "dark",
+          "layout": "media",
+          "title": [
+            "Fluid display",
+            "عرض سلس"
+          ],
+          "body": [
+            "Adaptive refresh for scrolling, browsing and viewing.",
+            "معدل تحديث متكيف للتصفح والتنقل والعرض."
+          ]
+        },
+        {
+          "id": "performance",
+          "icon": "chip",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "A20 Pro performance",
+            "أداء A20 Pro"
+          ],
+          "body": [
+            "Designed for demanding apps and graphics.",
+            "مصممة للتطبيقات والرسومات المتطلبة."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s26-ultra",
+      "name": "Galaxy S26 Ultra",
+      "brand": "Samsung",
+      "category": "smartphones",
+      "price": 4999,
+      "description": [
+        "A 6.9-inch Galaxy with an integrated S Pen and 200 MP main camera.",
+        "هاتف جالكسي بشاشة 6.9 إنش وقلم S Pen مدمج وكاميرا رئيسية 200 ميجابكسل."
+      ],
+      "colors": [
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#252627"
+        },
+        {
+          "en": "Cobalt Violet",
+          "ar": "بنفسجي كوبالت",
+          "hex": "#55536e"
+        }
+      ],
+      "options": [
+        {
+          "label": "512 GB / 12 GB RAM",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "6.9″ Dynamic AMOLED 2X"
+        },
+        {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث",
+          "value": "120 Hz"
+        },
+        {
+          "en": "Main camera",
+          "ar": "الكاميرا الرئيسية",
+          "value": "200 MP"
+        },
+        {
+          "en": "Weight",
+          "ar": "الوزن",
+          "value": "214 g"
+        }
+      ],
+      "source": "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "pen",
+          "icon": "pen",
+          "tone": "ice",
+          "layout": "wide",
+          "title": [
+            "Built-in S Pen",
+            "قلم S Pen مدمج"
+          ],
+          "body": [
+            "Take notes and sketch with the integrated S Pen.",
+            "دوّن الملاحظات وارسم بالقلم المدمج S Pen."
+          ],
+          "marketing": [
+            "Ideas, straight to the screen.",
+            "من الفكرة إلى الشاشة."
+          ]
+        },
+        {
+          "id": "camera",
+          "icon": "camera",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "High-resolution photography",
+            "تصوير عالي الدقة"
+          ],
+          "body": [
+            "A high-resolution main camera for framing your surroundings.",
+            "كاميرا رئيسية عالية الدقة لالتقاط ما حولك."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Expansive display",
+            "شاشة واسعة"
+          ],
+          "body": [
+            "A large AMOLED display for viewing and working.",
+            "شاشة AMOLED كبيرة للعرض والعمل."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pixel-11-pro",
+      "name": "Pixel 11 Pro",
+      "brand": "Google",
+      "category": "smartphones",
+      "price": 3999,
+      "description": [
+        "A compact Pixel with Tensor G6 and a triple rear camera system.",
+        "بيكسل بتصميم مدمج ومعالج Tensor G6 وثلاث كاميرات خلفية."
+      ],
+      "colors": [
+        {
+          "en": "Obsidian (Matte)",
+          "ar": "أسود مطفي",
+          "hex": "#303031"
+        },
+        {
+          "en": "Fog",
+          "ar": "ضبابي",
+          "hex": "#c6c8bf"
+        }
+      ],
+      "options": [
+        {
+          "label": "256 GB / 12 GB RAM",
+          "delta": 0
+        },
+        {
+          "label": "512 GB / 16 GB RAM",
+          "delta": 350
+        },
+        {
+          "label": "1 TB / 16 GB RAM",
+          "delta": 700
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "6.3″ LTPO OLED"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Tensor G6"
+        },
+        {
+          "en": "Main camera",
+          "ar": "الكاميرا الرئيسية",
+          "value": "50 MP"
+        },
+        {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث",
+          "value": "1–120 Hz"
+        }
+      ],
+      "source": "https://store.google.com/us/product/pixel_11_pro_specs?hl=en-US",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "form",
+          "icon": "frame",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Compact Pro design",
+            "تصميم احترافي مدمج"
+          ],
+          "body": [
+            "A compact format for carrying and using throughout the day.",
+            "تصميم مدمج للاستخدام والتنقل طوال اليوم."
+          ],
+          "marketing": [
+            "Pro, in a compact form.",
+            "احترافي بحجم مدمج."
+          ]
+        },
+        {
+          "id": "processor",
+          "icon": "chip",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Google Tensor G6",
+            "معالج Google Tensor G6"
+          ],
+          "body": [
+            "Custom Google silicon with a Titan M3 security coprocessor.",
+            "معالج من جوجل مع وحدة الأمان Titan M3."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "stone",
+          "layout": "text",
+          "title": [
+            "Pro display",
+            "شاشة احترافية"
+          ],
+          "body": [
+            "An LTPO display for a compact viewing experience.",
+            "شاشة LTPO في تصميم مدمج."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-m5",
+      "name": "MacBook Air 13″ M5",
+      "brand": "Apple",
+      "category": "laptops",
+      "price": 4299,
+      "description": [
+        "A thin MacBook Air with M5 and 16 GB unified memory.",
+        "ماك بوك إير نحيف بمعالج M5 وذاكرة موحّدة 16 جيجابايت."
+      ],
+      "colors": [
+        {
+          "en": "Sky Blue",
+          "ar": "أزرق سماوي",
+          "hex": "#b9cbd9"
+        },
+        {
+          "en": "Silver",
+          "ar": "فضي",
+          "hex": "#c5c6c8"
+        },
+        {
+          "en": "Midnight",
+          "ar": "منتصف الليل",
+          "hex": "#303946"
+        },
+        {
+          "en": "Starlight",
+          "ar": "ضوء النجوم",
+          "hex": "#e5d9bf"
+        }
+      ],
+      "options": [
+        {
+          "label": "512 GB SSD",
+          "delta": 0
+        },
+        {
+          "label": "1 TB SSD",
+          "delta": 350
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "13.6″ Liquid Retina"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Apple M5"
+        },
+        {
+          "en": "Resolution",
+          "ar": "الدقة",
+          "value": "2560 × 1664"
+        },
+        {
+          "en": "Memory",
+          "ar": "الذاكرة",
+          "value": "16 GB unified"
+        }
+      ],
+      "source": "https://support.apple.com/en-am/126320",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "mobility",
+          "icon": "bag",
+          "tone": "ice",
+          "layout": "wide",
+          "title": [
+            "Portable workspace",
+            "مساحة عمل متنقلة"
+          ],
+          "body": [
+            "A compact notebook for moving between work, study and home.",
+            "حاسوب مدمج للتنقل بين العمل والدراسة والمنزل."
+          ],
+          "marketing": [
+            "Your workspace goes with you.",
+            "مساحة عمل ترافقك."
+          ]
+        },
+        {
+          "id": "performance",
+          "icon": "chip",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Apple silicon",
+            "شرائح Apple"
+          ],
+          "body": [
+            "Apple M-series performance for your daily workflow.",
+            "أداء شرائح M-series لمهامك اليومية."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "Retina display",
+            "شاشة Retina"
+          ],
+          "body": [
+            "A Retina display for reading, editing and browsing.",
+            "شاشة Retina للقراءة والتحرير والتصفح."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zenbook-a14-ux3407na",
+      "name": "Zenbook A14 UX3407NA",
+      "brand": "ASUS",
+      "category": "laptops",
+      "price": 3899,
+      "description": [
+        "An ultra-light 14-inch OLED laptop powered by Snapdragon X2 Elite.",
+        "حاسوب محمول خفيف بشاشة OLED بحجم 14 إنش ومعالج Snapdragon X2 Elite."
+      ],
+      "colors": [
+        {
+          "en": "Zabriskie Beige",
+          "ar": "بيج زابريسكي",
+          "hex": "#d2c8b7"
+        }
+      ],
+      "options": [
+        {
+          "label": "1 TB SSD",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "14″ OLED"
+        },
+        {
+          "en": "Resolution",
+          "ar": "الدقة",
+          "value": "1920 × 1200"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Snapdragon X2 Elite"
+        },
+        {
+          "en": "Memory",
+          "ar": "الذاكرة",
+          "value": "32 GB LPDDR5X"
+        }
+      ],
+      "source": "https://www.asus.com/sa-en/laptops/for-home/zenbook/asus-zenbook-a14-ux3407/techspec/",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "dark",
+          "layout": "wide",
+          "title": [
+            "OLED display",
+            "شاشة OLED"
+          ],
+          "body": [
+            "An OLED panel for a vivid workspace.",
+            "شاشة OLED لمساحة عمل غنية بصريًا."
+          ],
+          "marketing": [
+            "Bring your work to life with OLED.",
+            "أعمالك بألوان OLED."
+          ]
+        },
+        {
+          "id": "mobility",
+          "icon": "bag",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Portable workspace",
+            "مساحة عمل متنقلة"
+          ],
+          "body": [
+            "Carry your projects between home, study and work.",
+            "اصطحب مشاريعك بين المنزل والدراسة والعمل."
+          ]
+        },
+        {
+          "id": "motion",
+          "icon": "frame",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "Snapdragon X2 Elite",
+            "معالج Snapdragon X2 Elite"
+          ],
+          "body": [
+            "An 18-core processor for everyday multitasking.",
+            "معالج بـ18 نواة للمهام المتعددة."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thinkpad-x1-carbon-gen14",
+      "name": "ThinkPad X1 Carbon Gen 14",
+      "brand": "Lenovo",
+      "category": "laptops",
+      "price": 6499,
+      "description": [
+        "An Aura Edition ThinkPad with a 14-inch OLED panel and Core Ultra 7.",
+        "ثينك باد من إصدار Aura بشاشة OLED بحجم 14 إنش ومعالج Core Ultra 7."
+      ],
+      "colors": [
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#242424"
+        }
+      ],
+      "options": [
+        {
+          "label": "512 GB SSD / 32 GB RAM",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "14″ 2.8K OLED"
+        },
+        {
+          "en": "Resolution",
+          "ar": "الدقة",
+          "value": "2880 × 1800"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Intel Core Ultra 7 366H"
+        },
+        {
+          "en": "Memory",
+          "ar": "الذاكرة",
+          "value": "32 GB LPDDR5X"
+        }
+      ],
+      "source": "https://psref.lenovo.com/Detail/ThinkPad/ThinkPad_X1_Carbon_Gen_14_Aura_Edition?M=21V70042TH",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "mobility",
+          "icon": "bag",
+          "tone": "dark",
+          "layout": "wide",
+          "title": [
+            "Lightweight business design",
+            "تصميم أعمال خفيف"
+          ],
+          "body": [
+            "A lightweight notebook designed for a mobile workday.",
+            "حاسوب خفيف يناسب يوم العمل المتنقل."
+          ],
+          "marketing": [
+            "Less to carry. More room to work.",
+            "وزن أخف، وعمل أكثر مرونة."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "OLED workspace",
+            "شاشة OLED"
+          ],
+          "body": [
+            "An OLED screen for reviewing documents and presentations.",
+            "شاشة OLED لمراجعة المستندات والعروض."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dell-xps-14-da14260",
+      "name": "Dell XPS 14 DA14260",
+      "brand": "Dell",
+      "category": "laptops",
+      "price": 5499,
+      "description": [
+        "A premium 14-inch laptop with Core Ultra X7 and a variable-refresh display.",
+        "حاسوب محمول فاخر بشاشة 14 إنش متغيرة التحديث ومعالج Core Ultra X7."
+      ],
+      "colors": [
+        {
+          "en": "Graphite",
+          "ar": "جرافيت",
+          "hex": "#4a4c51"
+        }
+      ],
+      "options": [
+        {
+          "label": "1 TB SSD / 32 GB RAM",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "14″ 1920 × 1200"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Intel Core Ultra X7 358H"
+        },
+        {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث",
+          "value": "1–120 Hz"
+        },
+        {
+          "en": "Memory",
+          "ar": "الذاكرة",
+          "value": "32 GB LPDDR5X"
+        }
+      ],
+      "source": "https://www.dell.com/en-us/shop/laptop-computers/spd/xps14da14260/da14260_so_14",
+      "available": false,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "form",
+          "icon": "frame",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Compact design",
+            "تصميم مدمج"
+          ],
+          "body": [
+            "A compact notebook for daily productivity.",
+            "حاسوب مدمج للإنتاجية اليومية."
+          ],
+          "marketing": [
+            "Your mobile workspace, refined.",
+            "مساحة عمل متنقلة بتصميم متقن."
+          ]
+        },
+        {
+          "id": "motion",
+          "icon": "screen",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Responsive display",
+            "شاشة سريعة الاستجابة"
+          ],
+          "body": [
+            "A high-refresh display for moving through your work.",
+            "شاشة بمعدل تحديث مرتفع للتنقل بين مهامك."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipad-air-m4",
+      "name": "iPad Air 11″ M4",
+      "brand": "Apple",
+      "category": "tablets",
+      "price": 2599,
+      "description": [
+        "An 11-inch Liquid Retina iPad Air with Apple M4.",
+        "آيباد إير بشاشة Liquid Retina بحجم 11 إنش ومعالج Apple M4."
+      ],
+      "colors": [
+        {
+          "en": "Blue",
+          "ar": "أزرق",
+          "hex": "#b0c6db"
+        },
+        {
+          "en": "Space Gray",
+          "ar": "رمادي فلكي",
+          "hex": "#747679"
+        },
+        {
+          "en": "Starlight",
+          "ar": "ضوء النجوم",
+          "hex": "#ded3be"
+        },
+        {
+          "en": "Purple",
+          "ar": "بنفسجي",
+          "hex": "#c7b9d8"
+        }
+      ],
+      "options": [
+        {
+          "label": "128 GB Wi-Fi",
+          "delta": 0
+        },
+        {
+          "label": "256 GB Wi-Fi",
+          "delta": 350
+        },
+        {
+          "label": "512 GB Wi-Fi",
+          "delta": 700
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "11″ Liquid Retina"
+        },
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "Apple M4"
+        },
+        {
+          "en": "Resolution",
+          "ar": "الدقة",
+          "value": "2360 × 1640"
+        }
+      ],
+      "source": "https://support.apple.com/en-us/126471",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "canvas",
+          "icon": "pen",
+          "tone": "ice",
+          "layout": "wide",
+          "title": [
+            "Touch-first creativity",
+            "إبداع باللمس"
+          ],
+          "body": [
+            "A touch-first tablet for reading, sketching and exploring.",
+            "جهاز لوحي باللمس للقراءة والرسم والاستكشاف."
+          ],
+          "marketing": [
+            "From thought to sketch.",
+            "من الفكرة إلى الرسم."
+          ]
+        },
+        {
+          "id": "processor",
+          "icon": "chip",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Apple silicon",
+            "شرائح Apple"
+          ],
+          "body": [
+            "M-series architecture for a range of tablet workflows.",
+            "بنية شرائح M-series لمهام متنوعة على الجهاز اللوحي."
+          ]
+        },
+        {
+          "id": "form",
+          "icon": "bag",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "Portable design",
+            "تصميم محمول"
+          ],
+          "body": [
+            "A versatile format for work and study away from your desk.",
+            "تصميم متعدد الاستخدامات للعمل والدراسة بعيدًا عن المكتب."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy-tab-s12-plus",
+      "name": "Galaxy Tab S12+",
+      "brand": "Samsung",
+      "category": "tablets",
+      "price": 3599,
+      "description": [
+        "A 12.6-inch Wi-Fi tablet with an AMOLED display and S Pen support.",
+        "جهاز لوحي واي فاي بشاشة AMOLED بحجم 12.6 إنش ودعم قلم S Pen."
+      ],
+      "colors": [
+        {
+          "en": "Silver",
+          "ar": "فضي",
+          "hex": "#c3c7cb"
+        }
+      ],
+      "options": [
+        {
+          "label": "256 GB Wi-Fi",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "12.6″ Dynamic AMOLED 2X"
+        },
+        {
+          "en": "Resolution",
+          "ar": "الدقة",
+          "value": "2800 × 1752"
+        },
+        {
+          "en": "Memory",
+          "ar": "الذاكرة",
+          "value": "12 GB"
+        },
+        {
+          "en": "Battery",
+          "ar": "البطارية",
+          "value": "10,600 mAh (typical)"
+        }
+      ],
+      "source": "https://www.samsung.com/sa_en/tablets/galaxy-tab-s/galaxy-tab-s12-plus-silver-256gb-sm-x840nzsamea/",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "pen",
+          "icon": "pen",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "S Pen support",
+            "دعم S Pen"
+          ],
+          "body": [
+            "Use S Pen support to write and draw directly on the tablet.",
+            "اكتب وارسم مباشرة باستخدام قلم S Pen المدعوم."
+          ],
+          "marketing": [
+            "A canvas for your S Pen.",
+            "مساحة واسعة لقلم S Pen."
+          ]
+        },
+        {
+          "id": "display",
+          "icon": "screen",
+          "tone": "dark",
+          "layout": "media",
+          "title": [
+            "Large AMOLED canvas",
+            "شاشة AMOLED واسعة"
+          ],
+          "body": [
+            "A large AMOLED screen for reading, media and creative work.",
+            "شاشة AMOLED كبيرة للقراءة والوسائط والعمل الإبداعي."
+          ]
+        },
+        {
+          "id": "motion",
+          "icon": "frame",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Fluid navigation",
+            "تنقل سلس"
+          ],
+          "body": [
+            "A high-refresh panel for moving between screens.",
+            "شاشة بمعدل تحديث مرتفع للتنقل بين الواجهات."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apple-watch-series-12",
+      "name": "Apple Watch Series 12",
+      "brand": "Apple",
+      "category": "wearables",
+      "price": 1699,
+      "description": [
+        "An aluminum Apple Watch with the S11 chip and 42 or 46 mm case.",
+        "ساعة أبل بهيكل ألمنيوم وشريحة S11 ومقاس 42 أو 46 مم."
+      ],
+      "colors": [
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#252527"
+        },
+        {
+          "en": "Space Gray",
+          "ar": "رمادي فلكي",
+          "hex": "#68696c"
+        },
+        {
+          "en": "Light Gold",
+          "ar": "ذهبي فاتح",
+          "hex": "#d7c4a5"
+        },
+        {
+          "en": "Dark Bronze",
+          "ar": "برونزي داكن",
+          "hex": "#705447"
+        }
+      ],
+      "options": [
+        {
+          "label": "42 mm GPS",
+          "delta": 0
+        },
+        {
+          "label": "46 mm GPS",
+          "delta": 350
+        }
+      ],
+      "specs": [
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "S11"
+        },
+        {
+          "en": "Capacity",
+          "ar": "السعة",
+          "value": "64 GB"
+        },
+        {
+          "en": "Thickness",
+          "ar": "السماكة",
+          "value": "9.7 mm"
+        }
+      ],
+      "source": "https://www.apple.com/apple-watch-series-12/specs/",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "design",
+          "icon": "watch",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Slim design",
+            "تصميم نحيف"
+          ],
+          "body": [
+            "A thin aluminum case in a choice of finishes.",
+            "هيكل ألومنيوم نحيف بتشطيبات متنوعة."
+          ],
+          "marketing": [
+            "Slim on your wrist.",
+            "تصميم نحيف على معصمك."
+          ]
+        },
+        {
+          "id": "routine",
+          "icon": "pulse",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Everyday convenience",
+            "راحة الاستخدام اليومي"
+          ],
+          "body": [
+            "A wrist-worn companion for everyday information.",
+            "رفيق على المعصم لمعلوماتك اليومية."
+          ]
+        },
+        {
+          "id": "processor",
+          "icon": "chip",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Dedicated watch chip",
+            "شريحة مخصصة للساعة"
+          ],
+          "body": [
+            "A dedicated watch chip at the heart of the device.",
+            "شريحة مخصصة للساعة في قلب الجهاز."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-venu-4",
+      "name": "Garmin Venu 4",
+      "brand": "Garmin",
+      "category": "wearables",
+      "price": 1799,
+      "description": [
+        "A 45 mm AMOLED smartwatch with up to 12 days in smartwatch mode.",
+        "ساعة ذكية AMOLED بمقاس 45 مم وبطارية تصل إلى 12 يومًا في وضع الساعة الذكية."
+      ],
+      "colors": [
+        {
+          "en": "Slate / Black",
+          "ar": "رمادي داكن / أسود",
+          "hex": "#292929"
+        }
+      ],
+      "options": [
+        {
+          "label": "45 mm",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Display",
+          "ar": "الشاشة",
+          "value": "1.4″ AMOLED"
+        },
+        {
+          "en": "Water rating",
+          "ar": "مقاومة الماء",
+          "value": "5 ATM"
+        },
+        {
+          "en": "Battery mode",
+          "ar": "وضع البطارية",
+          "value": "Up to 12 days (smartwatch)"
+        }
+      ],
+      "source": "https://www.garmin.com/en-US/compare/?compareProduct=1456&compareProduct=1614061",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "activity",
+          "icon": "pulse",
+          "tone": "ice",
+          "layout": "wide",
+          "title": [
+            "Daily activity",
+            "النشاط اليومي"
+          ],
+          "body": [
+            "A smartwatch centered on activity and daily routines.",
+            "ساعة ذكية تتمحور حول النشاط والروتين اليومي."
+          ],
+          "marketing": [
+            "Make movement part of your day.",
+            "اجعل الحركة جزءًا من يومك."
+          ]
+        },
+        {
+          "id": "water",
+          "icon": "drop",
+          "tone": "stone",
+          "layout": "text",
+          "title": [
+            "Water resistance",
+            "مقاومة الماء"
+          ],
+          "body": [
+            "Water-rated construction for compatible water activities.",
+            "هيكل مصنف لمقاومة الماء وفق الاستخدامات المناسبة."
+          ]
+        },
+        {
+          "id": "battery",
+          "icon": "battery",
+          "tone": "dark",
+          "layout": "media",
+          "title": [
+            "Up to 12 days",
+            "حتى 12 يومًا"
+          ],
+          "body": [
+            "Battery life in smartwatch mode varies with settings and usage.",
+            "يتفاوت عمر البطارية في وضع الساعة الذكية حسب الإعدادات والاستخدام."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm6",
+      "name": "WH-1000XM6",
+      "brand": "Sony",
+      "category": "accessories",
+      "price": 1199,
+      "description": [
+        "Wireless over-ear headphones with noise cancellation and multipoint connection.",
+        "سماعات لاسلكية محيطة بالأذن مع إلغاء الضوضاء والاتصال متعدد النقاط."
+      ],
+      "colors": [
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#28282a"
+        },
+        {
+          "en": "Platinum Silver",
+          "ar": "فضي بلاتيني",
+          "hex": "#d0ccc2"
+        }
+      ],
+      "options": [
+        {
+          "label": "Standard",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Driver",
+          "ar": "المحرك",
+          "value": "30 mm"
+        },
+        {
+          "en": "Weight",
+          "ar": "الوزن",
+          "value": "Approx. 254 g"
+        },
+        {
+          "en": "Type",
+          "ar": "النوع",
+          "value": "Over-ear"
+        },
+        {
+          "en": "Multipoint",
+          "ar": "اتصال متعدد",
+          "value": "Yes"
+        }
+      ],
+      "source": "https://www.sony.com/electronics/support/wireless-bluetooth-headphones/wh-1000xm6/specifications",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "quiet",
+          "icon": "sound",
+          "tone": "dark",
+          "layout": "wide",
+          "title": [
+            "Noise cancellation",
+            "عزل الضوضاء"
+          ],
+          "body": [
+            "Noise cancellation helps you focus on your listening.",
+            "يساعد عزل الضوضاء على التركيز أثناء الاستماع."
+          ],
+          "marketing": [
+            "Less noise. More listening.",
+            "ضوضاء أقل. استماع أكثر."
+          ]
+        },
+        {
+          "id": "comfort",
+          "icon": "headphones",
+          "tone": "stone",
+          "layout": "media",
+          "title": [
+            "Over-ear fit",
+            "تصميم حول الأذن"
+          ],
+          "body": [
+            "An over-ear design for your work or travel setup.",
+            "تصميم حول الأذن للعمل أو التنقل."
+          ]
+        },
+        {
+          "id": "wireless",
+          "icon": "headphones",
+          "tone": "stone",
+          "layout": "text",
+          "title": [
+            "Multipoint connection",
+            "اتصال متعدد النقاط"
+          ],
+          "body": [
+            "Connect to compatible devices with Bluetooth multipoint.",
+            "اتصل بأجهزة متوافقة عبر بلوتوث متعدد النقاط."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "airpods-pro-3",
+      "name": "AirPods Pro 3",
+      "brand": "Apple",
+      "category": "accessories",
+      "price": 999,
+      "description": [
+        "Wireless earbuds with active noise cancellation and IP57 resistance.",
+        "سماعات أذن لاسلكية مع إلغاء الضوضاء النشط ومقاومة IP57."
+      ],
+      "colors": [
+        {
+          "en": "White",
+          "ar": "أبيض",
+          "hex": "#f7f7f7"
+        }
+      ],
+      "options": [
+        {
+          "label": "MagSafe USB-C case",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Processor",
+          "ar": "المعالج",
+          "value": "H2"
+        },
+        {
+          "en": "Resistance",
+          "ar": "المقاومة",
+          "value": "IP57"
+        },
+        {
+          "en": "Weight",
+          "ar": "الوزن",
+          "value": "5.55 g each"
+        }
+      ],
+      "source": "https://www.apple.com/sa/airpods-pro/specs/",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "quiet",
+          "icon": "sound",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Active noise cancellation",
+            "عزل نشط للضوضاء"
+          ],
+          "body": [
+            "Active noise cancellation for listening on the move.",
+            "عزل نشط للضوضاء للاستماع أثناء التنقل."
+          ],
+          "marketing": [
+            "Tune out the distractions.",
+            "خفّف ضوضاء المحيط."
+          ]
+        },
+        {
+          "id": "case",
+          "icon": "bolt",
+          "tone": "ice",
+          "layout": "media",
+          "title": [
+            "USB-C charging",
+            "شحن USB-C"
+          ],
+          "body": [
+            "A USB-C case for your charging setup.",
+            "علبة شحن USB-C ضمن تجهيزاتك."
+          ]
+        },
+        {
+          "id": "resistance",
+          "icon": "drop",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Dust, sweat and water resistance",
+            "مقاومة الغبار والعرق والماء"
+          ],
+          "body": [
+            "IP57-rated earbuds and charging case under test conditions.",
+            "السماعات والعلبة بتصنيف IP57 وفق شروط الاختبار."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-master-4",
+      "name": "MX Master 4",
+      "brand": "Logitech",
+      "category": "accessories",
+      "price": 399,
+      "description": [
+        "A wireless productivity mouse with haptic feedback and precise tracking.",
+        "فأرة لاسلكية للعمل مع استجابة لمسية وتتبع دقيق."
+      ],
+      "colors": [
+        {
+          "en": "Graphite",
+          "ar": "جرافيت",
+          "hex": "#3c3d40"
+        }
+      ],
+      "options": [
+        {
+          "label": "Standard",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Sensor",
+          "ar": "المستشعر",
+          "value": "8,000 DPI optical"
+        },
+        {
+          "en": "Feedback",
+          "ar": "الاستجابة",
+          "value": "Haptic"
+        }
+      ],
+      "source": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007629",
+      "available": true,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "comfort",
+          "icon": "hand",
+          "tone": "stone",
+          "layout": "wide",
+          "title": [
+            "Ergonomic design",
+            "تصميم مريح"
+          ],
+          "body": [
+            "An ergonomic shape for everyday desktop work.",
+            "تصميم مريح للعمل المكتبي اليومي."
+          ],
+          "marketing": [
+            "Designed around your hand.",
+            "تصميم يراعي راحة يدك."
+          ]
+        },
+        {
+          "id": "precision",
+          "icon": "target",
+          "tone": "dark",
+          "layout": "text",
+          "title": [
+            "Haptic precision",
+            "دقة باستجابة لمسية"
+          ],
+          "body": [
+            "Tactile feedback for supported actions and an 8,000 DPI sensor.",
+            "استجابة لمسية للإجراءات المدعومة ومستشعر بدقة 8,000 DPI."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anker-prime-26k-300w",
+      "name": "Anker Prime 26K 300W",
+      "brand": "Anker",
+      "category": "accessories",
+      "price": 499,
+      "description": [
+        "A 26,250 mAh power bank with up to 300W combined output.",
+        "بطارية متنقلة بسعة 26,250 مللي أمبير ساعة وبقدرة إجمالية تصل إلى 300 واط."
+      ],
+      "colors": [
+        {
+          "en": "Black",
+          "ar": "أسود",
+          "hex": "#292929"
+        }
+      ],
+      "options": [
+        {
+          "label": "26,250 mAh",
+          "delta": 0
+        }
+      ],
+      "specs": [
+        {
+          "en": "Capacity",
+          "ar": "السعة",
+          "value": "26,250 mAh"
+        },
+        {
+          "en": "Output",
+          "ar": "الطاقة",
+          "value": "300 W combined max"
+        },
+        {
+          "en": "Ports",
+          "ar": "المنافذ",
+          "value": "2 USB-C, 1 USB-A"
+        }
+      ],
+      "source": "https://service.anker.com/product-description/a08J1000000YsC7IAK",
+      "available": false,
+      "media": {
+        "catalog": null,
+        "front": null,
+        "back": null,
+        "detail": null,
+        "variants": {}
+      },
+      "features": [
+        {
+          "id": "power",
+          "icon": "bolt",
+          "tone": "dark",
+          "layout": "wide",
+          "title": [
+            "Portable charging",
+            "شحن متنقل"
+          ],
+          "body": [
+            "High-capacity charging for compatible devices away from an outlet.",
+            "شحن بسعة كبيرة للأجهزة المتوافقة بعيدًا عن المقبس."
+          ],
+          "marketing": [
+            "Power when you’re away.",
+            "طاقة ترافقك أينما كنت."
+          ]
+        },
+        {
+          "id": "ports",
+          "icon": "plug",
+          "tone": "ice",
+          "layout": "text",
+          "title": [
+            "Multiple connections",
+            "منافذ متعددة"
+          ],
+          "body": [
+            "USB-C and USB-A connections for compatible charging cables.",
+            "منافذ USB-C وUSB-A لكابلات الشحن المتوافقة."
+          ]
+        },
+        {
+          "id": "output",
+          "icon": "bolt",
+          "tone": "stone",
+          "layout": "text",
+          "title": [
+            "300W combined output",
+            "قدرة إجمالية 300 واط"
+          ],
+          "body": [
+            "Total output across the ports, with up to 140W on a compatible USB-C connection.",
+            "قدرة إجمالية عبر المنافذ مع ما يصل إلى 140 واط عبر اتصال USB-C متوافق."
+          ]
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "smartphones",
+      "en": "Smartphones",
+      "ar": "الهواتف الذكية",
+      "line": [
+        "Everything in your hands.",
+        "كل ما تحتاجه بين يديك."
+      ]
+    },
+    {
+      "id": "laptops",
+      "en": "Laptops",
+      "ar": "الحواسيب المحمولة",
+      "line": [
+        "Built for your next move.",
+        "رفيق خطوتك القادمة."
+      ]
+    },
+    {
+      "id": "tablets",
+      "en": "Tablets",
+      "ar": "الأجهزة اللوحية",
+      "line": [
+        "Room for your ideas.",
+        "مساحة لأفكارك."
+      ]
+    },
+    {
+      "id": "wearables",
+      "en": "Wearables",
+      "ar": "الأجهزة القابلة للارتداء",
+      "line": [
+        "Keep up with every day.",
+        "واكب يومك."
+      ]
+    },
+    {
+      "id": "accessories",
+      "en": "Accessories",
+      "ar": "الملحقات",
+      "line": [
+        "Complete your setup.",
+        "أكمل تجربتك."
+      ]
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "iphone-18-pro",
+      "headline": [
+        "Designed to go further.",
+        "تصميم يذهب بك أبعد."
+      ],
+      "tone": "stone"
+    },
+    {
+      "id": "macbook-air-m5",
+      "headline": [
+        "Made to move.",
+        "صُمم ليواكبك."
+      ],
+      "tone": "ice"
+    },
+    {
+      "id": "sony-wh-1000xm6",
+      "headline": [
+        "Find your quiet.",
+        "استمتع بهدوئك."
+      ],
+      "tone": "warm"
+    }
+  ],
+  "articles": [
+    {
+      "id": "delivery",
+      "title": [
+        "Delivery & tracking",
+        "التوصيل والتتبع"
+      ],
+      "body": [
+        "## Follow your order\nOpen My Orders to see the latest progress of your purchase.\n- **Received:** We've accepted your order.\n- **Preparing:** We're getting your items ready.\n- **Dispatched:** Your delivery is on its way. For store pickup, look for Ready for pickup.\n- **Completed:** Your order has been delivered or collected.\nIf an estimated arrival date is available, you'll see it on your order. Tracking links, SMS and email updates are not available in Voltix.",
+        "## تابع طلبك\nافتح طلباتي للاطلاع على آخر تحديث لمشترياتك.\n- **تم الاستلام:** استلمنا طلبك.\n- **قيد التجهيز:** نجهز منتجاتك.\n- **تم الشحن:** طلبك في الطريق. لطلبات الاستلام من المتجر، انتظر حالة جاهز للاستلام.\n- **مكتمل:** تم تسليم طلبك أو استلامه.\nإذا توفر موعد وصول متوقع فسيظهر في تفاصيل طلبك. لا تتوفر روابط تتبع أو إشعارات SMS أو بريد إلكتروني في Voltix."
+      ],
+      "icon": "box",
+      "tone": "blue",
+      "desc": [
+        "Track your delivery or pickup.",
+        "تابع توصيل طلبك أو استلامه."
+      ],
+      "action": [
+        "My orders",
+        "طلباتي"
+      ],
+      "route": "orders",
+      "keywords": [
+        "tracking",
+        "parcel shipment arrived package pickup where order",
+        "وين طلبي شحنة استلام وصل متى يوصل تتبع الشحن",
+        "شحنتي الشحنه شحنتك طلبي طلبيه توصيل الطلب متى يوصل",
+        "no email tracking missing notification shipment ETA arrived when ready pickup email sms ما وصلني ايميل متى يوصل التتبع"
+      ]
+    },
+    {
+      "id": "returns",
+      "title": [
+        "Returns",
+        "الإرجاع"
+      ],
+      "body": [
+        "Changed your mind? You can request a return within {return_days} days of receiving an unopened item.\n## How to return an item\n1. Sign in to My Orders and find the delivered item.\n2. Ask Voltix Assistant for a return and tell us why you're returning it.\n3. Review the details and submit your request.\nYou can follow its progress in your order. Requests are reviewed before approval; submitting one does not guarantee a refund. Only one active request is allowed per item. Shipping labels and actual refunds are not provided in Voltix.",
+        "غيّرت رأيك؟ يمكنك طلب إرجاع المنتج غير المفتوح خلال {return_days} يومًا من استلامه.\n## طريقة إرجاع المنتج\n1. سجّل الدخول إلى طلباتي واختر المنتج الذي استلمته.\n2. اطلب الإرجاع من مساعد Voltix وأخبرنا بالسبب.\n3. راجع التفاصيل وقدّم طلبك.\nيمكنك متابعة الطلب من تفاصيل مشترياتك. يخضع الطلب للمراجعة قبل الموافقة، ولا يضمن تقديمه استرداد المبلغ. يتاح طلب نشط واحد لكل منتج. لا تصدر ملصقات شحن أو مبالغ مستردة فعلية في Voltix."
+      ],
+      "icon": "return",
+      "tone": "amber",
+      "desc": [
+        "Find out when and how you can return an item.",
+        "تعرّف على شروط الإرجاع وطريقته."
+      ],
+      "action": [
+        "Open Voltix Assistant",
+        "افتح مساعد Voltix"
+      ],
+      "route": "assistant",
+      "keywords": [
+        "return refund exchange send back unopened change mind return window",
+        "ارجاع استرجاع استرداد تبديل رجع ارجع اعيد مغلق غير مفتوح مدة الارجاع"
+      ]
+    },
+    {
+      "id": "warranty",
+      "title": [
+        "Warranty",
+        "الضمان"
+      ],
+      "body": [
+        "If your device develops a fault, you can request warranty review within {warranty_days} days of receiving it.\n## Get help with your device\n- Ask Voltix Assistant for troubleshooting help if appropriate.\n- If the problem continues, open Voltix Assistant, select your purchase and describe what happened.\n- Review the request before sending it. You'll find its status in My Orders.\nSubmitting a request does not guarantee repair, replacement or approval. Manufacturer-specific terms and actual repair appointments are not available in Voltix.",
+        "إذا واجهت عطلًا في جهازك، يمكنك طلب مراجعة الضمان خلال {warranty_days} يومًا من استلامه.\n## احصل على المساعدة لجهازك\n- اطلب من مساعد Voltix المساعدة في حل المشكلة عند الحاجة.\n- إذا استمرت المشكلة، افتح مساعد Voltix وحدد مشترياتك وصف ما حدث.\n- راجع الطلب قبل إرساله. يمكنك متابعة حالته من طلباتي.\nلا يضمن تقديم الطلب الإصلاح أو الاستبدال أو الموافقة. لا تتوفر شروط المصنع الخاصة أو مواعيد الصيانة الفعلية في Voltix."
+      ],
+      "icon": "shield",
+      "tone": "green",
+      "desc": [
+        "Help with a faulty device and warranty requests.",
+        "المساعدة عند تعطل الجهاز وطلبات الضمان."
+      ],
+      "action": [
+        "Open Voltix Assistant",
+        "افتح مساعد Voltix"
+      ],
+      "route": "assistant",
+      "keywords": [
+        "guarantee repair defect fault faulty broken coverage service claim",
+        "ضمان صيانة اصلاح عطل خربان خلل عيب ضمان الجهاز"
+      ]
+    },
+    {
+      "id": "device",
+      "title": [
+        "Device troubleshooting",
+        "حل مشاكل الأجهزة"
+      ],
+      "body": [
+        "Having trouble with your device? Voltix Assistant can help you troubleshoot.\n- Describe your device and the issue you are experiencing.\n- Check the power supply, connections and compatible accessories before taking further steps.\n- Keep your data safe. Don't erase your device or take it apart without qualified guidance.\nIf the issue continues, Voltix Assistant can help you check your warranty options.",
+        "تواجه مشكلة في جهازك؟ يمكن لمساعد Voltix مساعدتك في حلها.\n- صف جهازك والمشكلة التي تواجهها.\n- تحقق من الطاقة والتوصيلات والملحقات المتوافقة قبل اتخاذ خطوات أخرى.\n- حافظ على بياناتك. لا تمسح محتويات الجهاز أو تفككه دون إرشاد مختص.\nإذا استمرت المشكلة، يساعدك مساعد Voltix على معرفة خيارات الضمان."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Find simple solutions for common device problems.",
+        "حلول بسيطة للمشكلات الشائعة في الأجهزة."
+      ],
+      "action": [
+        "Open Voltix Assistant",
+        "افتح مساعد Voltix"
+      ],
+      "route": "assistant",
+      "keywords": [
+        "troubleshooting problem device help restart",
+        "مشكلة مشاكل جهاز اعادة تشغيل حل"
+      ]
+    },
+    {
+      "id": "cancellation",
+      "title": [
+        "Order cancellation",
+        "إلغاء الطلب"
+      ],
+      "body": [
+        "Need to change your plans? You can cancel an order while it's still Received or Preparing.\n## Cancel your order\nOpen My Orders and ask Voltix Assistant to cancel the order. Review and confirm the cancellation.\nOnce a delivery has been dispatched or a pickup is ready, cancellation is no longer available. After receiving the item, you may be able to request a return if it meets our conditions.\nIf you paid online, an eligible cancellation updates your payment record to Refunded; an unpaid order's payment is cancelled. No real funds are transferred in Voltix.",
+        "تغيّرت خططك؟ يمكنك إلغاء الطلب ما دام بحالة تم الاستلام أو قيد التجهيز.\n## إلغاء طلبك\nافتح طلباتي واطلب الإلغاء من مساعد Voltix، ثم راجع التفاصيل وأكد الإلغاء.\nإذا تم شحن الطلب أو أصبح جاهزًا للاستلام، لا يتاح إلغاؤه. يمكنك طلب الإرجاع بعد استلام المنتج إذا استوفى الشروط.\nعند إلغاء طلب مدفوع مؤهل، تتغير حالة الدفع إلى مسترد، ويُلغى الدفع غير المحصل. لا يتم تحويل مبالغ فعلية في Voltix."
+      ],
+      "icon": "cancel",
+      "tone": "slate",
+      "desc": [
+        "When you can cancel an order.",
+        "متى يمكنك إلغاء طلبك."
+      ],
+      "action": [
+        "Open Voltix Assistant",
+        "افتح مساعد Voltix"
+      ],
+      "route": "assistant",
+      "keywords": [
+        "cancel cancellation cancel new order stop shipment إلغاء الغاء ألغي الغي الطلب"
+      ]
+    },
+    {
+      "id": "payment-refund",
+      "title": [
+        "Payment and refunds",
+        "الدفع واسترداد المبلغ"
+      ],
+      "body": [
+        "## Ways to pay\nChoose online payment or pay when receiving your delivery or collecting your order. Prices are shown in Saudi riyals.\nWith online payment, the order displays Paid after successful authorization. Payment on delivery or pickup remains due until fulfillment.\n## Refunds\nIf an eligible paid order is cancelled, its payment record changes to Refunded. For returns or warranty requests, submission starts a review and does not guarantee a refund.\nThis checkout uses simulated payments. Do not enter real card or bank details; no money is charged or returned.",
+        "## طرق الدفع\nاختر الدفع الإلكتروني أو الدفع عند التوصيل أو الاستلام من المتجر. تعرض الأسعار بالريال السعودي.\nعند نجاح الدفع الإلكتروني يظهر الطلب بحالة مدفوع. يبقى الدفع عند التوصيل أو الاستلام مستحقًا حتى الاستلام.\n## استرداد المبلغ\nعند إلغاء طلب مدفوع مؤهل، تتغير حالة الدفع إلى مسترد. أما طلبات الإرجاع والضمان فتبدأ بالمراجعة ولا تضمن استرداد المبلغ.\nيستخدم إتمام الطلب دفعًا محاكى. لا تدخل بيانات بطاقة أو حساب بنكي حقيقية؛ لا يتم خصم أو استرداد مبالغ فعلية."
+      ],
+      "icon": "card",
+      "tone": "slate",
+      "desc": [
+        "Understand your payment options and refund status.",
+        "تعرّف على خيارات الدفع وحالة الاسترداد."
+      ],
+      "action": [
+        "My orders",
+        "طلباتي"
+      ],
+      "route": "orders",
+      "keywords": [
+        "payment refund money charged credit card exchange دفع فلوس مبلغ استرداد استبدال بطاقة"
+      ]
+    }
+  ],
+  "featured": [
+    "galaxy-s26-ultra",
+    "macbook-air-m5",
+    "ipad-air-m4",
+    "sony-wh-1000xm6"
+  ],
+  "editorial": [
+    [
+      "macbook-air-m5",
+      [
+        "Work from anywhere.",
+        "اعمل من أي مكان."
+      ],
+      [
+        "Explore laptops",
+        "تصفح الحواسيب"
+      ],
+      "laptops",
+      ""
+    ],
+    [
+      "sony-wh-1000xm6",
+      [
+        "A quieter world.",
+        "عالم أكثر هدوءًا."
+      ],
+      [
+        "Explore audio",
+        "تصفح الصوتيات"
+      ],
+      "accessories",
+      "tone-light"
+    ]
+  ],
+  "policies": {
+    "return_days": 14,
+    "warranty_days": 365
+  },
+  "knowledge_exclusions": {
+    "cancellation": [
+      "noise cancellation",
+      "noise cancelling",
+      "إلغاء الضوضاء",
+      "إلغاء الضجيج"
+    ]
+  },
+  "search_aliases": {
+    "smartphones": "phone phones mobile smartphone smartphones جوال جوالات هاتف هواتف موبايل",
+    "laptops": "laptop laptops notebook computer لابتوب لاب توب حاسوب كمبيوتر محمول",
+    "tablets": "tablet tablets ipad تابلت ايباد جهاز لوحي",
+    "wearables": "watch watches smartwatch wearable ساعة ساعات ساعه ذكية",
+    "accessories": "accessory accessories ملحقات اكسسوارات",
+    "Apple": "ابل أبل apple",
+    "Samsung": "سامسونج سامسونغ",
+    "Google": "قوقل جوجل غوغل",
+    "ASUS": "اسوس",
+    "Lenovo": "لينوفو",
+    "Dell": "ديل",
+    "Garmin": "جارمن غارمن",
+    "Sony": "سوني",
+    "Logitech": "لوجيتك لوجيتش",
+    "Anker": "انكر أنكر",
+    "iphone-18-pro": "ايفون آيفون iphone",
+    "macbook-air-m5": "ماك بوك ماكبوك macbook",
+    "ipad-air-m4": "ايباد آيباد ipad",
+    "apple-watch-series-12": "ابل واتش ساعة ابل",
+    "airpods-pro-3": "ايربودز اير بودز سماعة سماعات earbuds earphones headphones",
+    "sony-wh-1000xm6": "سماعة سماعات headphones headset",
+    "mx-master-4": "mouse mice ماوس فأرة",
+    "anker-prime-26k-300w": "powerbank power bank charger شاحن باور بانك بطارية",
+    "galaxy-s26-ultra": "جالكسي غالاكسي جالاكسي galaxy اس 26",
+    "galaxy-tab-s12-plus": "جالكسي تاب",
+    "pixel-11-pro": "بيكسل بكسل pixel",
+    "garmin-venu-4": "فينو venu"
+  },
+  "knowledge": [
+    {
+      "id": "iphone-charge",
+      "title": [
+        "iPhone not charging",
+        "الآيفون لا يشحن"
+      ],
+      "body": [
+        "Check the cable and power adapter for damage. Try another compatible cable and outlet; keep the charging port dry. Restart the iPhone. If the problem persists, seek qualified support; do not insert metal objects.",
+        "افحص الكابل والمحول بحثًا عن التلف. جرّب كابلًا متوافقًا ومقبسًا آخر وحافظ على جفاف منفذ الشحن. أعد تشغيل الآيفون. عند استمرار المشكلة اطلب دعمًا مختصًا ولا تدخل أجسامًا معدنية."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "iPhone not charging",
+        "الآيفون لا يشحن"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "iphone apple charging battery plug power cable ايفون اي فون شحن يشحن بطارية كيبل منفذ"
+      ]
+    },
+    {
+      "id": "galaxy-wifi",
+      "title": [
+        "Galaxy Wi-Fi connection",
+        "اتصال واي فاي في جالكسي"
+      ],
+      "body": [
+        "Toggle Wi-Fi, restart the phone and router, and test another network. If only one network fails, check its settings. Do not reset all settings before backing up necessary information.",
+        "أوقف الواي فاي وشغّله وأعد تشغيل الهاتف والموجه وجرّب شبكة أخرى. إذا تعذّر الاتصال بشبكة واحدة فراجع إعداداتها. لا تعِد ضبط كل الإعدادات قبل حفظ المعلومات اللازمة."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Galaxy Wi-Fi connection",
+        "اتصال واي فاي في جالكسي"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "samsung galaxy wifi internet network wireless disconnect سامسونج جالكسي واي فاي نت شبكة اتصال يفصل"
+      ]
+    },
+    {
+      "id": "pixel-camera",
+      "title": [
+        "Pixel camera problems",
+        "مشاكل كاميرا بيكسل"
+      ],
+      "body": [
+        "Close and reopen the camera app, clean the lens with a soft dry cloth, and restart the phone. Check for app and system updates. If the fault persists, contact qualified support.",
+        "أغلق تطبيق الكاميرا وافتحه مجددًا ونظف العدسة بقطعة قماش ناعمة وجافة وأعد تشغيل الهاتف. تحقق من تحديثات التطبيق والنظام. عند استمرار العطل اطلب دعمًا مختصًا."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Pixel camera problems",
+        "مشاكل كاميرا بيكسل"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "google pixel photo camera blurry crash بيكسل بكسل قوقل كاميرا تصوير ضبابية عدسة"
+      ]
+    },
+    {
+      "id": "laptop-power",
+      "title": [
+        "Laptop will not start",
+        "اللابتوب لا يعمل"
+      ],
+      "body": [
+        "Connect the correct power adapter to a working outlet. Disconnect external accessories and try a normal restart. If the laptop becomes unusually hot or has damaged wiring, disconnect power if safe and seek qualified service.",
+        "صل محول الطاقة المناسب بمقبس يعمل. افصل الملحقات الخارجية وجرّب إعادة تشغيل عادية. عند سخونة غير معتادة أو تلف الأسلاك افصل الكهرباء إن كان آمنًا واطلب الصيانة المختصة."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Laptop will not start",
+        "اللابتوب لا يعمل"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "macbook air asus lenovo dell laptop notebook computer boot black screen power lights charging لابتوبي كمبيوتري يشحن لابتوب كمبيوتر ماك بوك شاشة سوداء تشغيل يشتغل"
+      ]
+    },
+    {
+      "id": "tablet-touch",
+      "title": [
+        "Tablet touchscreen problems",
+        "مشاكل لمس الجهاز اللوحي"
+      ],
+      "body": [
+        "Clean and dry the screen with a soft cloth, disconnect accessories, and restart the tablet. Test whether the issue occurs in more than one app. Seek service if touch still fails; avoid opening the device.",
+        "نظف الشاشة وجففها بقطعة ناعمة وافصل الملحقات وأعد تشغيل الجهاز اللوحي. اختبر المشكلة في أكثر من تطبيق. اطلب الصيانة إذا استمرت مشكلة اللمس ولا تفتح الجهاز."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Tablet touchscreen problems",
+        "مشاكل لمس الجهاز اللوحي"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "ipad galaxy tab tablet touchscreen touch screen frozen ايباد تابلت لمس شاشة تعلق"
+      ]
+    },
+    {
+      "id": "audio-pairing",
+      "title": [
+        "Headphones will not pair",
+        "السماعات لا تقترن"
+      ],
+      "body": [
+        "Charge the headphones, check Bluetooth is enabled, and disconnect them from other devices. Follow the exact model pairing instructions and retry. Check audio output selection before requesting service.",
+        "اشحن السماعات وتأكد من تفعيل البلوتوث وافصلها عن الأجهزة الأخرى. اتبع تعليمات الاقتران لطرازك وأعد المحاولة. تحقق من اختيار مخرج الصوت قبل طلب الصيانة."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Headphones will not pair",
+        "السماعات لا تقترن"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "sony xm5 airpods earbuds headphone bluetooth pair pairing paired connect audio سماعات سوني ايربودز اقتران بلوتوث تربط صوت"
+      ]
+    },
+    {
+      "id": "watch-sync",
+      "title": [
+        "Wearable synchronization",
+        "مزامنة الساعة الذكية"
+      ],
+      "body": [
+        "Keep the watch close to the paired phone, check Bluetooth and the companion app, then restart both devices. Check for updates. Avoid factory resetting until you have safely backed up supported data.",
+        "قرّب الساعة من الهاتف المقترن وتحقق من البلوتوث والتطبيق المرافق ثم أعد تشغيل الجهازين. تحقق من التحديثات. تجنب إعادة ضبط المصنع قبل حفظ البيانات المدعومة."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Wearable synchronization",
+        "مزامنة الساعة الذكية"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "garmin venu apple watch wearable sync steps activity ساعة جارمن ابل واتش مزامنة خطوات نشاط"
+      ]
+    },
+    {
+      "id": "watch-charge",
+      "title": [
+        "Smartwatch not charging",
+        "الساعة الذكية لا تشحن"
+      ],
+      "body": [
+        "Use the charger that came with the watch and clean the back of the watch and the charger contacts with a soft dry cloth. Place the watch so it sits flat and centred on the charger, and plug the charger directly into a working wall adapter or USB port. Leave it for at least 30 minutes, then restart the watch. If it still does not charge, note the watch model and what you tried before requesting warranty support.",
+        "استخدم الشاحن المرفق مع الساعة، ونظّف ظهر الساعة ونقاط التلامس في الشاحن بقطعة قماش ناعمة وجافة. ضع الساعة مستوية في منتصف الشاحن، ووصّل الشاحن مباشرة بمحوّل كهربائي أو منفذ USB يعمل. اتركها 30 دقيقة على الأقل، ثم أعد تشغيلها. إذا استمرت المشكلة، فدوّن موديل الساعة وما جربته قبل طلب دعم الضمان."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Smartwatch not charging",
+        "الساعة الذكية لا تشحن"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "apple watch garmin venu wearable smartwatch watch charging charge charger battery not charging ساعة ساعه ذكية ابل واتش جارمن شحن تشحن شاحن بطارية"
+      ]
+    },
+    {
+      "id": "power-bank",
+      "title": [
+        "Power bank not charging a device",
+        "الباور بانك لا يشحن الجهاز"
+      ],
+      "body": [
+        "Check the charge indicator and use a compatible cable and port. Try another supported device. Stop using a damaged, swollen or unusually hot power bank; do not attempt to open it.",
+        "تحقق من مؤشر الشحن واستخدم كابلًا ومنفذًا متوافقين. جرّب جهازًا آخر مدعومًا. توقف عن استخدام بنك طاقة متضرر أو منتفخ أو شديد السخونة ولا تحاول فتحه."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Power bank not charging a device",
+        "الباور بانك لا يشحن الجهاز"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "anker powerbank power bank charger charging انكر باور بانك بنك طاقة شاحن"
+      ]
+    },
+    {
+      "id": "mouse-connection",
+      "title": [
+        "Wireless mouse connection",
+        "اتصال الماوس اللاسلكي"
+      ],
+      "body": [
+        "Charge the mouse or check its battery. Verify the selected connection mode, reconnect the receiver or Bluetooth, and test another surface. Check the manufacturer app only if needed for your model.",
+        "اشحن الفأرة أو تحقق من البطارية. تحقق من وضع الاتصال المحدد وأعد توصيل المستقبل أو البلوتوث وجرّب سطحًا آخر. راجع تطبيق المصنع عند الحاجة لطرازك."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Wireless mouse connection",
+        "اتصال الماوس اللاسلكي"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "logitech mx master mouse cursor receiver pointer ماوس لوجيتك فأرة مؤشر اتصال"
+      ]
+    },
+    {
+      "id": "claim-review",
+      "title": [
+        "Claim review and confirmation",
+        "مراجعة المطالبة وتأكيدها"
+      ],
+      "body": [
+        "## After you send a support request\nYour request receives a reference number and appears under Support requests in My Orders. You can check its status at any time. Submitted means we have received it for review, not that it has been approved.\n## Changed your mind?\nIf your device starts working again, you can ask Voltix Assistant to withdraw a request that is still awaiting review. Confirm the withdrawal and it will remain in your history as Withdrawn. You can submit a new eligible request if needed; only one active request is allowed per item.\nReview decisions, actual repairs and refunds are not provided in Voltix.",
+        "## بعد تقديم طلب الدعم\nيحصل طلبك على رقم مرجعي ويظهر في طلباتي ضمن طلبات الدعم. يمكنك متابعة حالته في أي وقت. تعني حالة مقدّم أننا استلمناه للمراجعة، وليس أنه تمت الموافقة عليه.\n## غيّرت رأيك؟\nإذا عاد جهازك للعمل، يمكنك طلب سحب الطلب الذي ما زال بانتظار المراجعة من مساعد Voltix. بعد تأكيد السحب، يبقى الطلب في سجلك بحالة مسحوب. يمكنك تقديم طلب جديد إذا استوفى الشروط؛ يتاح طلب نشط واحد لكل منتج.\nلا تتوفر قرارات المراجعة أو الإصلاحات أو الاستردادات الفعلية في Voltix."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Track or withdraw a support request.",
+        "تابع طلب الدعم أو اسحبه."
+      ],
+      "action": [
+        "Open Voltix Assistant",
+        "افتح مساعد Voltix"
+      ],
+      "route": "assistant",
+      "keywords": [
+        "claim submitted pending approval rejected refund request confirmation مطالبة تأكيد موافقة مراجعة قبول طلب",
+        "duplicate overlapping active claim already submitted return warranty",
+        "مطالبة مكررة مطالبة قائمة تعارض إرجاع ضمان",
+        "next steps after submission what happens next track claim status procedure follow up الخطوات التالية بعد تقديم المطالبة متابعة حالة الطلب",
+        "withdraw retract close cancel warranty claim resolved working again سحب إلغاء مطالبة الضمان اشتغل الجهاز"
+      ]
+    },
+    {
+      "id": "airpods-compatibility",
+      "title": [
+        "AirPods and non-Apple devices",
+        "توافق AirPods مع الأجهزة غير التابعة لآبل"
+      ],
+      "body": [
+        "Yes, you can pair AirPods with Android phones and other devices that support Bluetooth. Listen to music and take calls as you would with other Bluetooth headphones.\nSiri isn't available on non-Apple devices, and other features may vary depending on your device.\nTo connect, turn on Bluetooth and follow the pairing instructions for your AirPods model.\nSource: Apple Support — Pair AirPods with a non-Apple device.",
+        "نعم، يمكنك إقران AirPods بهواتف Android والأجهزة الأخرى التي تدعم Bluetooth والاستماع للموسيقى وإجراء المكالمات.\nلا يتوفر Siri على الأجهزة غير التابعة لآبل، وقد تختلف المزايا الأخرى باختلاف جهازك.\nللاتصال، فعّل Bluetooth واتبع تعليمات الإقران الخاصة بطراز AirPods.\nالمصدر: دعم Apple — إقران AirPods بجهاز غير تابع لآبل."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Bluetooth compatibility across platforms",
+        "التوافق عبر Bluetooth بين المنصات"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "airpods android compatibility galaxy samsung bluetooth non apple headphones earbuds work together iphone siri",
+        "ايربودز سماعات ابل سامسونج جالكسي اندرويد توافق اقتران بلوتوث تعمل معا سيري"
+      ]
+    },
+    {
+      "id": "battery-runtime",
+      "title": [
+        "Laptop or tablet battery drains quickly",
+        "نفاد بطارية اللابتوب أو التابلت بسرعة"
+      ],
+      "body": [
+        "Check battery usage in Settings to see which apps are using the most power. Compare how quickly the charge drops during use and while idle. Note any recent changes to apps or display brightness. If it continues, share the device model and how long a full charge lasts.",
+        "راجع استهلاك البطارية في الإعدادات لمعرفة التطبيقات الأكثر استهلاكًا. قارن سرعة انخفاض الشحن أثناء الاستخدام وفي وضع الخمول، ولاحظ أي تغيير حديث في التطبيقات أو سطوع الشاشة. إذا استمرت المشكلة، فاذكر موديل الجهاز ومدة تشغيله بعد الشحن الكامل."
+      ],
+      "icon": "tool",
+      "tone": "slate",
+      "desc": [
+        "Short battery life on laptops and tablets",
+        "قصر عمر الشحن في الأجهزة المحمولة واللوحية"
+      ],
+      "action": [
+        "Get help",
+        "المساعدة"
+      ],
+      "route": "support",
+      "keywords": [
+        "battery drain draining drains quickly fast short battery life laptop tablet notebook discharge",
+        "بطارية البطارية تخلص تنفد بسرعة شحن استهلاك لابتوب تابلت حاسب محمول جهاز لوحي"
+      ]
+    }
+  ]
+}

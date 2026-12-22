@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voltix</title>
+<style>
+/* Host theme variables (MCP Apps) win; these are fallbacks. */
+:root{color-scheme:light dark;--bg:var(--color-background-primary,#fff);--bg2:var(--color-background-secondary,#f5f7fb);--fg:var(--color-text-primary,#171b24);--muted:var(--color-text-secondary,#5d6676);--line:var(--color-border-primary,#e3e7ee);--accent:#1f4fd1;--font:var(--font-sans,system-ui,-apple-system,"Segoe UI",sans-serif)}
+:root[data-theme=dark]{--bg:var(--color-background-primary,#1d1f24);--bg2:var(--color-background-secondary,#26292f);--fg:var(--color-text-primary,#f1f2f4);--muted:var(--color-text-secondary,#a2a8b3);--line:var(--color-border-primary,#363a42);--accent:#7aa2ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent;color:var(--fg);font:14px/1.45 var(--font)}
+main{padding:4px 2px;display:grid;gap:10px}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden}
+.head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.head .id{font-weight:650;font-variant-numeric:tabular-nums}
+.head .sub{color:var(--muted);font-size:12.5px}
+.grow{flex:1;min-width:0}
+.pill{flex:none;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.s-received,.s-preparing{background:#fff1d6;color:#7a5207}.s-dispatched{background:#dfe9ff;color:#173c9e}
+.s-completed,.s-submitted{background:#dcf5e5;color:#17663a}.s-cancelled,.s-withdrawn{background:#eceef2;color:#4b5261}
+:root[data-theme=dark] .s-received,:root[data-theme=dark] .s-preparing{background:#4a3a12;color:#ffd98a}
+:root[data-theme=dark] .s-dispatched{background:#1f3266;color:#b9ccff}
+:root[data-theme=dark] .s-completed,:root[data-theme=dark] .s-submitted{background:#173d27;color:#9fe3b9}
+:root[data-theme=dark] .s-cancelled,:root[data-theme=dark] .s-withdrawn{background:#33363d;color:#c6cad2}
+.line{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.line+.line{border-top:1px solid var(--line)}
+.sw{flex:none;width:28px;height:28px;border-radius:8px;border:1px solid var(--line)}
+.thumb{flex:none;width:44px;height:44px;object-fit:contain;border-radius:8px;background:var(--bg2)}
+.thumb+.sw{width:12px;height:12px;border-radius:50%}
+.lock{font-size:18px}
+.name{font-weight:600}
+.meta{color:var(--muted);font-size:12.5px}
+.price{font-variant-numeric:tabular-nums;white-space:nowrap}
+.foot{display:flex;gap:12px;align-items:center;padding:10px 14px;background:var(--bg2);font-size:13px}
+.foot b{font-variant-numeric:tabular-nums}
+.title{font-weight:650;padding:0 2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.prod{padding:12px 14px;display:grid;gap:6px;align-content:start}
+.pic{margin:-12px -14px 4px;background:var(--bg2);aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+:root[data-theme=dark] .pic img{mix-blend-mode:normal}
+.more{color:var(--accent);font-weight:600;text-decoration:none;font-size:13px;margin-top:2px}
+.more:hover{text-decoration:underline}
+.specs{margin:0;padding:0;list-style:none;display:grid;gap:2px;font-size:12.5px;color:var(--muted)}
+.specs b{color:var(--fg);font-weight:600}
+.dots{display:flex;gap:5px}.dots i{width:12px;height:12px;border-radius:50%;border:1px solid var(--line)}
+.note{padding:12px 14px;color:var(--muted)}
+.empty{color:var(--muted);padding:4px 2px}
+.go{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"><p class="empty">Loading…</p></main>
+<script>
+"use strict";
+// Voltix view for MCP Apps hosts (Claude, ChatGPT). It renders the structured result
+// of the tool that opened it. It never calls tools itself and holds no secrets.
+// The only action is opening the store's checkout link, through the host (ui/open-link).
+const app=document.getElementById('app');
+const STATUS={received:'Received',preparing:'Preparing',dispatched:'Dispatched',completed:'Delivered',cancelled:'Cancelled',submitted:'Submitted for review',withdrawn:'Withdrawn'};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sar=n=>'SAR '+Number(n||0).toLocaleString('en-US');
+const day=iso=>iso?new Date(iso).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
+const pill=s=>'<span class="pill s-'+esc(s)+'">'+esc(STATUS[s]||s)+'</span>';
+const safeHex=h=>/^#[0-9a-f]{3,8}$/i.test(h||'')?h:'#ccc';
+
+// Lines come in two shapes: the compact one outside apps get (name, finish, option, unit_price)
+// and the full store record (product, color and option indexes, unitPrice).
+const unit=l=>l.unit_price??l.unitPrice??0;
+function lineInfo(l){
+  const p=l.product||{}, c=(p.colors||[])[l.color]||{}, o=(p.options||[])[l.option]||{};
+  return {name:l.name||p.name||l.id, finish:l.finish||c.en, hex:l.hex||c.hex, option:typeof l.option==='string'?l.option:o.label};
+}
+function line(l){
+  const i=lineInfo(l);
+  return '<div class="line"><span class="sw" style="background:'+safeHex(i.hex)+'"></span><div class="grow"><div class="name">'+esc(i.name)+'</div><div class="meta">'+esc([i.finish,i.option,l.qty>1?'× '+l.qty:''].filter(Boolean).join(' · '))+'</div></div><span class="price">'+sar(unit(l)*l.qty)+'</span></div>';
+}
+function order(o){
+  const total=o.total??(o.lines||[]).reduce((s,l)=>s+unit(l)*l.qty,0);
+  const when=o.status==='completed'?'Delivered '+day(o.delivered_at):o.status==='cancelled'?'Cancelled '+day(o.cancelled_at):o.estimated_delivery_at?(o.delivery==='pickup'?'Ready by ':'Arrives by ')+day(o.estimated_delivery_at):'';
+  const pay={paid:'Paid online',pending:o.payment?.method==='on_pickup'?'Pay at pickup':'Pay on delivery',refunded:'Refunded',voided:'Payment cancelled'}[o.payment?.status]||'';
+  return '<section class="card"><div class="head"><div class="grow"><div class="id">'+esc(o.id)+'</div><div class="sub">Ordered '+day(o.created)+' · '+(o.delivery==='pickup'?'Store pickup':'Home delivery')+'</div></div>'+pill(o.status)+'</div>'+(o.lines||[]).map(line).join('')+'<div class="foot"><span class="grow">'+esc(when)+'</span>'+(pay?'<span class="meta">'+esc(pay)+'</span>':'')+'<span>Total <b>'+sar(total)+'</b></span></div></section>';
+}
+function orderRow(o){
+  const total=o.total??(o.lines||[]).reduce((s,l)=>s+unit(l)*l.qty,0), first=(o.lines||[])[0]?lineInfo(o.lines[0]).name:'Order', more=(o.lines||[]).length-1;
+  return '<div class="line"><div class="grow"><div class="name">'+esc(first)+(more>0?' <span class="meta">+'+more+' more</span>':'')+'</div><div class="meta">'+esc(o.id)+' · '+day(o.created)+'</div></div>'+pill(o.status)+'<span class="price">'+sar(total)+'</span></div>';
+}
+function claim(c){
+  const kind=c.kind==='warranty'?'Warranty claim':'Return request';
+  const note=c.details?.issue?'<div class="note">'+esc(c.details.issue)+(c.details.description&&c.details.description!==c.details.issue?' — '+esc(c.details.description):'')+'</div>':'';
+  return '<section class="card"><div class="head"><div class="grow"><div class="id">'+esc(kind)+' · '+esc(c.product_name||c.item_id)+'</div><div class="sub">'+esc(c.id)+' · Order '+esc(c.order_id)+(c.submitted_at?' · '+day(c.submitted_at):'')+'</div></div>'+pill(c.status)+'</div>'+note+'</section>';
+}
+const safeUrl=u=>/^https?:\/\//.test(u||'')?u:'';
+function product(p){
+  const specs=(p.specs||[]).slice(0,4).map(s=>'<li>'+esc(s.en)+': <b>'+esc(s.value)+'</b></li>').join('');
+  const img=safeUrl(p.media?.image), page=safeUrl(p.media?.page);
+  return '<section class="card prod">'+(img?'<div class="pic"><img src="'+esc(img)+'" alt="'+esc(p.name)+'" loading="lazy" onerror="this.parentNode.remove()"></div>':'')+'<div class="meta">'+esc(p.brand)+'</div><div class="name">'+esc(p.name)+'</div><div class="price">From '+sar(p.price)+(p.available===false?' · <span class="meta">Out of stock</span>':'')+'</div><ul class="specs">'+specs+'</ul><div class="dots">'+(p.colors||[]).map(c=>'<i title="'+esc(c.en)+'" style="background:'+safeHex(c.hex)+'"></i>').join('')+'</div>'+(page?'<a class="more" href="'+esc(page)+'" target="_blank" rel="noopener" data-open>View on Voltix</a>':'')+'</section>';
+}
+function bag(d){
+  const lines=d.cart.map(l=>'<div class="line">'+(safeUrl(l.image)?'<img class="thumb" src="'+esc(l.image)+'" alt="" onerror="this.remove()">':'')+'<span class="sw" style="background:'+safeHex(l.hex)+'"></span><div class="grow"><div class="name">'+esc(l.name)+'</div><div class="meta">'+esc([l.finish,l.option,l.qty>1?'× '+l.qty:''].filter(Boolean).join(' · '))+'</div></div><span class="price">'+sar(l.unit_price*l.qty)+'</span></div>').join('');
+  return '<section class="card"><div class="head"><div class="grow"><div class="id">Your bag</div><div class="sub">Not ordered yet · you check out on the Voltix website</div></div></div>'+lines+'<div class="foot"><span class="grow">Total <b>'+sar(d.total)+'</b></span><a class="go" href="'+esc(/^https?:\/\//.test(d.checkout_url)?d.checkout_url:'#')+'" target="_blank" rel="noopener" data-open>Continue to checkout</a></div></section>';
+}
+function render(data){
+  if(!data||typeof data!=='object'){app.innerHTML='';return size();}
+  let html='';
+  if(data.failure)html=data.failure.code==='verification_required'?'<section class="card"><div class="head"><span class="lock" aria-hidden="true">🔒</span><div class="grow"><div class="id">Verify it’s you</div><div class="sub">'+(/^https?:\/\//.test(data.failure.verify_url||'')?'Open the Voltix page and enter your 6-digit access code there. The code is never shared with the chat. Then return here to continue.':'Type the 6-digit access code from your Voltix account in the chat. Your orders appear here after that.')+'</div></div></div>'+(/^https?:\/\//.test(data.failure.verify_url||'')?'<div class="foot"><span class="grow"></span><a class="go" href="'+esc(data.failure.verify_url)+'" target="_blank" rel="noopener" data-open>Verify on Voltix</a></div>':'')+'</section>':'<section class="card"><div class="note">'+esc(data.failure.message||'Not available')+'</div></section>';
+  else if(Array.isArray(data.orders))html=(data.customer_name?'<div class="title">'+esc(data.customer_name)+'’s orders</div>':'')+(data.orders.length>1?'<section class="card">'+[...data.orders].sort((a,b)=>String(b.created).localeCompare(String(a.created))).map(orderRow).join('')+'</section>':data.orders.map(order).join('')||'<p class="empty">No orders yet.</p>');
+  else if(data.order&&data.kind==='cancel')html='<div class="title">Order cancelled</div>'+order(data.order);
+  else if(data.order)html=order(data.order);
+  else if(Array.isArray(data.claims))html=data.claims.map(claim).join('')||'<p class="empty">No return or warranty requests yet.</p>';
+  else if(data.id&&data.kind&&data.order_id)html=claim(data);
+  else if(Array.isArray(data.cart))html=bag(data);
+  else if(Array.isArray(data.products))html=data.products.length?'<div class="grid">'+data.products.map(product).join('')+'</div>':'<p class="empty">No matching products.</p>';
+  app.innerHTML=html;size();
+}
+
+// MCP Apps bridge: JSON-RPC 2.0 over postMessage with the host.
+let nextId=1;const pending=new Map();
+const post=m=>window.parent.postMessage({jsonrpc:'2.0',...m},'*');
+const request=(method,params)=>new Promise((resolve,reject)=>{const id=nextId++;pending.set(id,{resolve,reject});post({id,method,params})});
+// Report the content's own height. scrollHeight never drops below the frame's height,
+// which left a tall empty area in ChatGPT; measure with max-content like the MCP Apps SDK.
+let lastH=0,queued=false;
+function size(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;const html=document.documentElement,keep=html.style.height;html.style.height='max-content';const h=Math.ceil(html.getBoundingClientRect().height);html.style.height=keep;if(h===lastH)return;lastH=h;post({method:'ui/notifications/size-changed',params:{width:Math.ceil(window.innerWidth),height:h}});try{window.openai?.notifyIntrinsicHeight?.(h)}catch{}})}
+function theme(ctx){
+  if(!ctx)return;
+  if(ctx.theme)document.documentElement.dataset.theme=ctx.theme;
+  const vars=ctx.styles?.variables||{};
+  for(const [k,v] of Object.entries(vars))if(k.startsWith('--')&&typeof v==='string')document.documentElement.style.setProperty(k,v);
+}
+window.addEventListener('message',e=>{
+  if(e.source!==window.parent)return;
+  const m=e.data;if(!m||m.jsonrpc!=='2.0')return;
+  if(m.id!=null&&pending.has(m.id)){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result);return;}
+  if(m.method==='ui/notifications/tool-result')render(m.params?.structuredContent);
+  else if(m.method==='ui/notifications/host-context-changed')theme(m.params);
+  else if(m.id!=null&&m.method==='ping')post({id:m.id,result:{}});
+});
+// Ask the host to open the checkout link; if it can't, the plain link still works.
+app.addEventListener('click',e=>{const a=e.target.closest('[data-open]');if(!a)return;e.preventDefault();request('ui/open-link',{url:a.href}).catch(()=>window.open(a.href,'_blank','noopener'));});
+{const ro=new ResizeObserver(size);ro.observe(document.documentElement);ro.observe(document.body);}
+request('ui/initialize',{appInfo:{name:'Voltix',version:'1.0.0'},appCapabilities:{},protocolVersion:'2026-01-26'})
+  .then(r=>{theme(r?.hostContext);post({method:'ui/notifications/initialized',params:{}});})
+  .catch(()=>{});
+// ChatGPT also exposes the result here; use it when the bridge is not available.
+if(window.openai?.toolOutput)render(window.openai.toolOutput);
+</script>
+</body>
+</html>

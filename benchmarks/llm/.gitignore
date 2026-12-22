@@ -1,3 +1,4 @@
 __pycache__/
 .env
-results/*.jsonl
+results/*
+!results/README.md
